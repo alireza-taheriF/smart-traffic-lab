@@ -1,0 +1,8511 @@
+{
+ "runs": 150,
+ "seed0": 5000,
+ "warm": 300,
+ "meas": 1800,
+ "rows": [
+  {
+   "seed": 5000,
+   "layout": "cross",
+   "load": 476,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.14,
+   "sensorNoise": 0.78,
+   "platoon": 0.41,
+   "smart": {
+    "delay": 18.08561721404311,
+    "queue": 8.955307262569832,
+    "maxWait": 184.29999999999382,
+    "thr": 1744,
+    "ev": [
+     25.20000000000573,
+     18.99999999998272
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 32.77770345596422,
+    "queue": 16.24581005586592,
+    "maxWait": 110.09999999999802,
+    "thr": 1750,
+    "ev": [
+     32.50000000000739,
+     31.299999999971533
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 20.81438202247197,
+    "queue": 10.134078212290502,
+    "maxWait": 108.89999999999809,
+    "thr": 1746,
+    "ev": [
+     18.800000000004275,
+     52.39999999995234
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    12.4,
+    7,
+    22.6,
+    7.1
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.44823415593040095,
+   "gainVsTuned": 0.13109996758408604,
+   "conflicts": 0
+  },
+  {
+   "seed": 5001,
+   "layout": "cross",
+   "load": 357,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.05,
+   "sensorNoise": 1.2,
+   "platoon": 0.6,
+   "smart": {
+    "delay": 14.365390070922093,
+    "queue": 5.720670391061453,
+    "maxWait": 128.299999999997,
+    "thr": 1394,
+    "ev": [
+     18.200000000004138,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 30.74168975069254,
+    "queue": 12.262569832402235,
+    "maxWait": 102.79999999999843,
+    "thr": 1402,
+    "ev": [
+     47.300000000010755,
+     19.99999999998181
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 18.681907433380204,
+    "queue": 7.290502793296089,
+    "maxWait": 46.700000000000394,
+    "thr": 1402,
+    "ev": [
+     32.80000000000746,
+     35.99999999996726
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    8.8,
+    7,
+    8.5,
+    7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5327065562296076,
+   "gainVsTuned": 0.23105335351065404,
+   "conflicts": 0
+  },
+  {
+   "seed": 5002,
+   "layout": "cross",
+   "load": 671,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.13,
+   "sensorNoise": 0.46,
+   "platoon": 0.6,
+   "smart": {
+    "delay": 26.329983922829346,
+    "queue": 18.279329608938546,
+    "maxWait": 219.09999999999184,
+    "thr": 2438,
+    "ev": [
+     19.30000000000439,
+     26.599999999975807
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 125.11494071147116,
+    "queue": 88.10055865921788,
+    "maxWait": 379.2000000000177,
+    "thr": 2248,
+    "ev": [
+     70.70000000001608,
+     56.199999999948886
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 63.57832278480951,
+    "queue": 44.625698324022345,
+    "maxWait": 203.6999999999927,
+    "thr": 2420,
+    "ev": [
+     31.00000000000705,
+     106.79999999990287
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    26,
+    13.1,
+    20,
+    18.7
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7895536394526279,
+   "gainVsTuned": 0.5858653898130157,
+   "conflicts": 0
+  },
+  {
+   "seed": 5003,
+   "layout": "cross",
+   "load": 1119,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.06,
+   "sensorNoise": 0.37,
+   "platoon": 0.44,
+   "smart": {
+    "delay": 27.39045077105549,
+    "queue": 25.502793296089386,
+    "maxWait": 186.79999999999367,
+    "thr": 3222,
+    "ev": [
+     23.699999999978445,
+     21.899999999980082
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 116.6497089639159,
+    "queue": 111.15642458100558,
+    "maxWait": 385.6000000000192,
+    "thr": 2944,
+    "ev": [
+     30.299999999972442,
+     49.39999999995507
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 77.05137668424054,
+    "queue": 72.88826815642459,
+    "maxWait": 131.6999999999968,
+    "thr": 3068,
+    "ev": [
+     67.49999999993861,
+     41.19999999996253
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    32.6,
+    20.8,
+    49.9,
+    25.9
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.765190577719072,
+   "gainVsTuned": 0.6445170488867111,
+   "conflicts": 0
+  },
+  {
+   "seed": 5004,
+   "layout": "cross",
+   "load": 670,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.14,
+   "sensorNoise": 1.46,
+   "platoon": 0.03,
+   "smart": {
+    "delay": 46.07407407407378,
+    "queue": 39.98324022346369,
+    "maxWait": 233.999999999991,
+    "thr": 3062,
+    "ev": [
+     22.500000000005116,
+     25.999999999976353
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 94.47510944340742,
+    "queue": 83.92178770949721,
+    "maxWait": 439.4000000000314,
+    "thr": 2918,
+    "ev": [
+     331.80000000006385,
+     23.399999999978718
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 65.74544883866845,
+    "queue": 58.184357541899445,
+    "maxWait": 129.69999999999692,
+    "thr": 3058,
+    "ev": [
+     53.80000000001223,
+     29.699999999972988
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    30.5,
+    27,
+    41.6,
+    19.4
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.512315208254158,
+   "gainVsTuned": 0.2992051178001066,
+   "conflicts": 0
+  },
+  {
+   "seed": 5005,
+   "layout": "cross",
+   "load": 1001,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.17,
+   "sensorNoise": 1.08,
+   "platoon": 0.39,
+   "smart": {
+    "delay": 96.26071223435005,
+    "queue": 93.3463687150838,
+    "maxWait": 469.6000000000383,
+    "thr": 3174,
+    "ev": [
+     24.400000000005548,
+     24.39999999997781
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 184.07618778281656,
+    "queue": 180.81564245810057,
+    "maxWait": 482.60000000004123,
+    "thr": 2862,
+    "ev": [
+     37.800000000008595,
+     57.299999999947886
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 155.4744450768364,
+    "queue": 151.65921787709496,
+    "maxWait": 271.8999999999933,
+    "thr": 2970,
+    "ev": [
+     48.000000000010914,
+     21.599999999980355
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    51.3,
+    20.1,
+    40.5,
+    28.1
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.477060485694522,
+   "gainVsTuned": 0.3808582999812128,
+   "conflicts": 0
+  },
+  {
+   "seed": 5006,
+   "layout": "cross",
+   "load": 917,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.06,
+   "sensorNoise": 1.71,
+   "platoon": 0.48,
+   "smart": {
+    "delay": 54.76976160602245,
+    "queue": 48.86033519553072,
+    "maxWait": 328.70000000000624,
+    "thr": 3056,
+    "ev": [
+     23.29999999997881,
+     25.29999999997699
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 138.77600246762384,
+    "queue": 124.91061452513966,
+    "maxWait": 384.50000000001893,
+    "thr": 2788,
+    "ev": [
+     34.99999999996817,
+     69.69999999993661
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 72.65322580645065,
+    "queue": 65.15642458100558,
+    "maxWait": 280.39999999999526,
+    "thr": 3028,
+    "ev": [
+     28.39999999997417,
+     111.09999999989896
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    40.5,
+    18.3,
+    46.7,
+    37.1
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6053369413144746,
+   "gainVsTuned": 0.2461482474029444,
+   "conflicts": 0
+  },
+  {
+   "seed": 5007,
+   "layout": "grid",
+   "load": 556,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.1,
+   "sensorNoise": 1.1,
+   "platoon": 0.37,
+   "smart": {
+    "delay": 36.401349163518496,
+    "queue": 37.910614525139664,
+    "maxWait": 127.69999999999702,
+    "thr": 3530,
+    "ev": [
+     45.799999999958345,
+     38.59999999996489
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 69.06003193187826,
+    "queue": 71.73743016759776,
+    "maxWait": 139.99999999999633,
+    "thr": 3422,
+    "ev": [
+     112.19999999989795,
+     125.19999999988613
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 46.157035445756996,
+    "queue": 47.23463687150838,
+    "maxWait": 104.19999999999835,
+    "thr": 3470,
+    "ev": [
+     118.69999999989204,
+     68.19999999993797
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    12.4,
+    7,
+    11.5,
+    7.6
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.47290280433948717,
+   "gainVsTuned": 0.21135859762274434,
+   "conflicts": 0
+  },
+  {
+   "seed": 5008,
+   "layout": "cross",
+   "load": 703,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.18,
+   "sensorNoise": 1.19,
+   "platoon": 0.45,
+   "smart": {
+    "delay": 17.30203180212016,
+    "queue": 11.005586592178771,
+    "maxWait": 158.2999999999953,
+    "thr": 2210,
+    "ev": [
+     20.000000000004547,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 47.42966175195137,
+    "queue": 30.502793296089386,
+    "maxWait": 262.69999999999123,
+    "thr": 2210,
+    "ev": [
+     56.400000000012824,
+     18.199999999983447
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 27.770862676056186,
+    "queue": 17.51396648044693,
+    "maxWait": 147.29999999999592,
+    "thr": 2226,
+    "ev": [
+     18.200000000004138,
+     24.39999999997781
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    15.7,
+    7,
+    22.2,
+    10.6
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6352065107989451,
+   "gainVsTuned": 0.3769717561911452,
+   "conflicts": 0
+  },
+  {
+   "seed": 5009,
+   "layout": "corridor",
+   "load": 364,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.1,
+   "sensorNoise": 0.66,
+   "platoon": 0.57,
+   "smart": {
+    "delay": 22.465301724137873,
+    "queue": 17.256983240223462,
+    "maxWait": 128.69999999999698,
+    "thr": 2716,
+    "ev": [
+     18.30000000000416,
+     55.69999999994934
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 51.601350390902105,
+    "queue": 40.33519553072626,
+    "maxWait": 103.69999999999838,
+    "thr": 2706,
+    "ev": [
+     19.40000000000441,
+     105.69999999990387
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 27.18112391930837,
+    "queue": 20.592178770949722,
+    "maxWait": 47.1000000000004,
+    "thr": 2708,
+    "ev": [
+     25.400000000005775,
+     124.99999999988631
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7.4,
+    7,
+    9.7,
+    7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5646373291793008,
+   "gainVsTuned": 0.1734962177859234,
+   "conflicts": 0
+  },
+  {
+   "seed": 5010,
+   "layout": "cross",
+   "load": 430,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.18,
+   "sensorNoise": 0.06,
+   "platoon": 0.49,
+   "smart": {
+    "delay": 17.457425742574358,
+    "queue": 7.737430167597766,
+    "maxWait": 95.59999999999884,
+    "thr": 1596,
+    "ev": [
+     18.900000000004297,
+     21.599999999980355
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 32.26951219512185,
+    "queue": 14.608938547486034,
+    "maxWait": 102.39999999999846,
+    "thr": 1588,
+    "ev": [
+     16.700000000003797,
+     29.299999999973352
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 19.28323057953155,
+    "queue": 8.625698324022347,
+    "maxWait": 107.49999999999817,
+    "thr": 1592,
+    "ev": [
+     28.000000000006366,
+     24.39999999997781
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    7,
+    7,
+    7
+   ],
+   "tunedCycleMul": 0.8,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.4590117868216991,
+   "gainVsTuned": 0.09468355571577403,
+   "conflicts": 0
+  },
+  {
+   "seed": 5011,
+   "layout": "grid",
+   "load": 881,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.15,
+   "sensorNoise": 0.08,
+   "platoon": 0.24,
+   "smart": {
+    "delay": 41.1364898540405,
+    "queue": 63.94972067039106,
+    "maxWait": 215.79999999999202,
+    "thr": 5364,
+    "ev": [
+     42.70000000000965,
+     41.9999999999618
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 80.62783793223946,
+    "queue": 127.90502793296089,
+    "maxWait": 285.0999999999963,
+    "thr": 5224,
+    "ev": [
+     81.50000000001847,
+     113.09999999989714
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 64.48264520643744,
+    "queue": 101.83240223463687,
+    "maxWait": 193.89999999999327,
+    "thr": 5334,
+    "ev": [
+     101.20000000002295,
+     132.19999999987976
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    19.2,
+    8.7,
+    30,
+    17.7
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.4897979294866859,
+   "gainVsTuned": 0.36205331337843827,
+   "conflicts": 0
+  },
+  {
+   "seed": 5012,
+   "layout": "tee",
+   "load": 791,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.12,
+   "sensorNoise": 0.38,
+   "platoon": 0.07,
+   "smart": {
+    "delay": 95.96783919598214,
+    "queue": 63.35195530726257,
+    "maxWait": 167.69999999999476,
+    "thr": 2068,
+    "ev": [
+     25.300000000005753
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 142.9447215295222,
+    "queue": 95.49162011173185,
+    "maxWait": 190.89999999999344,
+    "thr": 1986,
+    "ev": [
+     29.100000000006617
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 190.47437810946718,
+    "queue": 127.42458100558659,
+    "maxWait": 328.9000000000063,
+    "thr": 1906,
+    "ev": [
+     20.300000000004616
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.9,
+    21.1,
+    12.7
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.3286367053703203,
+   "gainVsTuned": 0.4961640502596699,
+   "conflicts": 0
+  },
+  {
+   "seed": 5013,
+   "layout": "corridor",
+   "load": 897,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.09,
+   "sensorNoise": 1.36,
+   "platoon": 0.36,
+   "smart": {
+    "delay": 30.618714555765337,
+    "queue": 36,
+    "maxWait": 201.79999999999282,
+    "thr": 4036,
+    "ev": [
+     32.49999999997044,
+     21.09999999998081
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 88.65255102041156,
+    "queue": 105.79888268156425,
+    "maxWait": 384.700000000019,
+    "thr": 3876,
+    "ev": [
+     70.6999999999357,
+     18.89999999998281
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 41.30441937000457,
+    "queue": 48.402234636871505,
+    "maxWait": 116.39999999999766,
+    "thr": 3988,
+    "ev": [
+     34.49999999996862,
+     28.29999999997426
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    11.3,
+    7,
+    20.5,
+    16.8
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.654621167655789,
+   "gainVsTuned": 0.2587060894989661,
+   "conflicts": 0
+  },
+  {
+   "seed": 5014,
+   "layout": "cross",
+   "load": 1147,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.07,
+   "sensorNoise": 0.21,
+   "platoon": 0.47,
+   "smart": {
+    "delay": 101.4839768339795,
+    "queue": 116.67039106145252,
+    "maxWait": 306.40000000000117,
+    "thr": 3494,
+    "ev": [
+     24.700000000005616,
+     23.09999999997899
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 199.42074215034398,
+    "queue": 232.53072625698323,
+    "maxWait": 483.20000000004137,
+    "thr": 3140,
+    "ev": [
+     29.20000000000664,
+     21.399999999980537
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 162.59576190476307,
+    "queue": 189.39664804469274,
+    "maxWait": 173.19999999999445,
+    "thr": 3290,
+    "ev": [
+     24.300000000005525,
+     68.59999999993761
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    33.4,
+    27.8,
+    74.1,
+    44.7
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.4911062122240505,
+   "gainVsTuned": 0.37585103298435585,
+   "conflicts": 0
+  },
+  {
+   "seed": 5015,
+   "layout": "corridor",
+   "load": 843,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.15,
+   "sensorNoise": 0.5,
+   "platoon": 0.38,
+   "smart": {
+    "delay": 65.3910415926057,
+    "queue": 102.59217877094972,
+    "maxWait": 312.00000000000244,
+    "thr": 5144,
+    "ev": [
+     44.59999999995944,
+     81.89999999992551
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 141.7912000000042,
+    "queue": 226.06703910614524,
+    "maxWait": 288.099999999997,
+    "thr": 4772,
+    "ev": [
+     64.29999999994152
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 86.90329362298503,
+    "queue": 137.40782122905028,
+    "maxWait": 305.700000000001,
+    "thr": 5030,
+    "ev": [
+     114.39999999989595,
+     154.19999999985976
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    15,
+    14.6,
+    44.6,
+    10.2
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5388215799527492,
+   "gainVsTuned": 0.24754242484417832,
+   "conflicts": 0
+  },
+  {
+   "seed": 5016,
+   "layout": "tee",
+   "load": 617,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.18,
+   "sensorNoise": 0.68,
+   "platoon": 0.18,
+   "smart": {
+    "delay": 46.25610997963288,
+    "queue": 25.251396648044693,
+    "maxWait": 187.29999999999364,
+    "thr": 1802,
+    "ev": [
+     24.90000000000566,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 139.8161809045331,
+    "queue": 77.26256983240224,
+    "maxWait": 174.29999999999438,
+    "thr": 1678,
+    "ev": [
+     19.100000000004343,
+     18.199999999983447
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 171.14424424426255,
+    "queue": 94.90502793296089,
+    "maxWait": 185.79999999999373,
+    "thr": 1656,
+    "ev": [
+     29.20000000000664,
+     28.999999999973625
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    20.7,
+    23.6,
+    12.7
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6691648299904809,
+   "gainVsTuned": 0.7297244193990264,
+   "conflicts": 0
+  },
+  {
+   "seed": 5017,
+   "layout": "cross",
+   "load": 879,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.05,
+   "sensorNoise": 1.9,
+   "platoon": 0.39,
+   "smart": {
+    "delay": 84.02452830189029,
+    "queue": 86.64245810055866,
+    "maxWait": 425.2000000000282,
+    "thr": 3378,
+    "ev": [
+     33.50000000000762,
+     21.899999999980082
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 127.61221455125394,
+    "queue": 133.43575418994413,
+    "maxWait": 387.20000000001954,
+    "thr": 3250,
+    "ev": [
+     413.7000000000031,
+     21.499999999980446
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 126.51297182349846,
+    "queue": 132.23463687150837,
+    "maxWait": 348.3000000000107,
+    "thr": 3278,
+    "ev": [
+     40.400000000009186,
+     38.99999999996453
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    50.7,
+    17.9,
+    51.2,
+    43.1
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.3415635909355462,
+   "gainVsTuned": 0.3358425852242639,
+   "conflicts": 0
+  },
+  {
+   "seed": 5018,
+   "layout": "cross",
+   "load": 804,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.15,
+   "sensorNoise": 0.31,
+   "platoon": 0.51,
+   "smart": {
+    "delay": 20.32704748795577,
+    "queue": 16.47486033519553,
+    "maxWait": 217.39999999999193,
+    "thr": 2850,
+    "ev": [
+     18.199999999994702,
+     25.09999999997717
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 60.750952380951894,
+    "queue": 49.642458100558656,
+    "maxWait": 183.49999999999386,
+    "thr": 2758,
+    "ev": [
+     41.999999999973056,
+     41.89999999996189
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 38.811088154270074,
+    "queue": 31.335195530726256,
+    "maxWait": 257.89999999999014,
+    "thr": 2800,
+    "ev": [
+     23.199999999990155,
+     35.59999999996762
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    27,
+    7,
+    34.1,
+    10.9
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6654036407447466,
+   "gainVsTuned": 0.47625669738612186,
+   "conflicts": 0
+  },
+  {
+   "seed": 5019,
+   "layout": "cross",
+   "load": 840,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.06,
+   "sensorNoise": 1.06,
+   "platoon": 0.45,
+   "smart": {
+    "delay": 58.14322541966357,
+    "queue": 54.134078212290504,
+    "maxWait": 175.09999999999434,
+    "thr": 3122,
+    "ev": [
+     27.80000000000632,
+     29.699999999972988
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 153.28054085833296,
+    "queue": 144.75418994413408,
+    "maxWait": 384.10000000001884,
+    "thr": 2826,
+    "ev": [
+     53.80000000001223,
+     28.59999999997399
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 94.27293768545871,
+    "queue": 87.96648044692738,
+    "maxWait": 197.79999999999305,
+    "thr": 2982,
+    "ev": [
+     30.500000000006935,
+     21.699999999980264
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    27.7,
+    27.5,
+    30.1,
+    28.3
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6206744502982835,
+   "gainVsTuned": 0.3832458513846443,
+   "conflicts": 0
+  },
+  {
+   "seed": 5020,
+   "layout": "grid",
+   "load": 674,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.07,
+   "sensorNoise": 1.92,
+   "platoon": 0.56,
+   "smart": {
+    "delay": 72.41378378378285,
+    "queue": 119.49720670391062,
+    "maxWait": 196.19999999999314,
+    "thr": 5574,
+    "ev": [
+     36.300000000008254,
+     24.09999999997808
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 184.61296296297374,
+    "queue": 309.97206703910615,
+    "maxWait": 1131.0000000000668,
+    "thr": 4920,
+    "ev": [
+     59.000000000013415,
+     33.099999999969896
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 107.91995374958515,
+    "queue": 181.82122905027933,
+    "maxWait": 185.99999999999372,
+    "thr": 5576,
+    "ev": [
+     125.29999999996073,
+     34.79999999996835
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    27.4,
+    22.2,
+    36.9,
+    29.6
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6077535259628206,
+   "gainVsTuned": 0.32900468108233216,
+   "conflicts": 0
+  },
+  {
+   "seed": 5021,
+   "layout": "cross",
+   "load": 502,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.07,
+   "sensorNoise": 1.06,
+   "platoon": 0.48,
+   "smart": {
+    "delay": 17.456405529953997,
+    "queue": 10.502793296089385,
+    "maxWait": 151.69999999999567,
+    "thr": 2120,
+    "ev": [
+     25.300000000005753,
+     16.99999999998454
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 32.2977313974591,
+    "queue": 19.58100558659218,
+    "maxWait": 102.79999999999843,
+    "thr": 2108,
+    "ev": [
+     22.800000000005184,
+     18.7999999999829
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 23.24230769230772,
+    "queue": 13.932960893854748,
+    "maxWait": 66.90000000000047,
+    "thr": 2118,
+    "ev": [
+     16.700000000003797,
+     28.199999999974352
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    19.5,
+    8.9,
+    15.3,
+    9
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.4595160472686539,
+   "gainVsTuned": 0.24893836872612374,
+   "conflicts": 0
+  },
+  {
+   "seed": 5022,
+   "layout": "corridor",
+   "load": 935,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.09,
+   "sensorNoise": 1.79,
+   "platoon": 0.31,
+   "smart": {
+    "delay": 41.83926634768726,
+    "queue": 73.14525139664805,
+    "maxWait": 250.59999999999005,
+    "thr": 5918,
+    "ev": [
+     26.600000000006048,
+     23.999999999978172
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 75.9527124490436,
+    "queue": 134.15083798882682,
+    "maxWait": 287.1999999999968,
+    "thr": 5802,
+    "ev": [
+     18.200000000004138,
+     48.39999999995598
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 64.37388555169122,
+    "queue": 112.68156424581005,
+    "maxWait": 300.3999999999998,
+    "thr": 5798,
+    "ev": [
+     22.100000000005025,
+     35.199999999967986
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    21.1,
+    11.4,
+    30.3,
+    10.5
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.4491405902619071,
+   "gainVsTuned": 0.3500583972969755,
+   "conflicts": 0
+  },
+  {
+   "seed": 5023,
+   "layout": "cross",
+   "load": 870,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.06,
+   "sensorNoise": 1.49,
+   "platoon": 0.23,
+   "smart": {
+    "delay": 57.716718458669376,
+    "queue": 51.642458100558656,
+    "maxWait": 236.39999999999085,
+    "thr": 3056,
+    "ev": [
+     26.599999999975807,
+     19.799999999981992
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 173.0173218673331,
+    "queue": 156.49720670391062,
+    "maxWait": 375.40000000001686,
+    "thr": 2662,
+    "ev": [
+     60.7999999999447,
+     27.49999999997499
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 117.03117683302469,
+    "queue": 105.40223463687151,
+    "maxWait": 311.20000000000226,
+    "thr": 2876,
+    "ev": [
+     58.79999999994652,
+     38.6999999999648
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    29,
+    12.5,
+    58.2,
+    33.9
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6664107510407216,
+   "gainVsTuned": 0.5068261294080872,
+   "conflicts": 0
+  },
+  {
+   "seed": 5024,
+   "layout": "cross",
+   "load": 529,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.05,
+   "sensorNoise": 0.13,
+   "platoon": 0.12,
+   "smart": {
+    "delay": 18.64171483622356,
+    "queue": 10.625698324022347,
+    "maxWait": 137.79999999999646,
+    "thr": 2040,
+    "ev": [
+     26.100000000005934,
+     22.699999999979354
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 71.36609523809835,
+    "queue": 41.55865921787709,
+    "maxWait": 286.1999999999966,
+    "thr": 1958,
+    "ev": [
+     51.50000000001171,
+     18.199999999983447
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 26.44498069498069,
+    "queue": 14.87709497206704,
+    "maxWait": 68.1000000000004,
+    "thr": 2032,
+    "ev": [
+     30.500000000006935,
+     35.59999999996762
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    9.2,
+    7,
+    20.2,
+    15.2
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7387875184423458,
+   "gainVsTuned": 0.2950754984002769,
+   "conflicts": 0
+  },
+  {
+   "seed": 5025,
+   "layout": "cross",
+   "load": 461,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.06,
+   "sensorNoise": 0.56,
+   "platoon": 0.41,
+   "smart": {
+    "delay": 15.089813486370236,
+    "queue": 5.76536312849162,
+    "maxWait": 123.89999999999723,
+    "thr": 1350,
+    "ev": [
+     21.60000000000491,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 28.253835227272805,
+    "queue": 11.022346368715084,
+    "maxWait": 101.39999999999851,
+    "thr": 1358,
+    "ev": [
+     24.600000000005593,
+     24.09999999997808
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 17.54841954023001,
+    "queue": 6.748603351955308,
+    "maxWait": 86.19999999999938,
+    "thr": 1348,
+    "ev": [
+     33.30000000000757,
+     28.999999999973625
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    7,
+    11.3,
+    7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.465919817080112,
+   "gainVsTuned": 0.14010413007412914,
+   "conflicts": 0
+  },
+  {
+   "seed": 5026,
+   "layout": "cross",
+   "load": 862,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.09,
+   "sensorNoise": 0.95,
+   "platoon": 0.25,
+   "smart": {
+    "delay": 19.624087078651524,
+    "queue": 15.541899441340782,
+    "maxWait": 184.89999999999378,
+    "thr": 2782,
+    "ev": [
+     23.100000000005252,
+     18.99999999998272
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 78.31872427983411,
+    "queue": 63.357541899441344,
+    "maxWait": 240.39999999999063,
+    "thr": 2726,
+    "ev": [
+     45.70000000001039,
+     31.899999999970987
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 30.695363321799153,
+    "queue": 25.318435754189945,
+    "maxWait": 98.59999999999867,
+    "thr": 2812,
+    "ev": [
+     30.00000000000682,
+     28.899999999973716
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    12.2,
+    8.8,
+    33.6,
+    13.3
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7494330090396477,
+   "gainVsTuned": 0.3606823651859191,
+   "conflicts": 0
+  },
+  {
+   "seed": 5027,
+   "layout": "cross",
+   "load": 1084,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.12,
+   "sensorNoise": 0.58,
+   "platoon": 0.48,
+   "smart": {
+    "delay": 92.60522193211875,
+    "queue": 98.65921787709497,
+    "maxWait": 299.19999999999953,
+    "thr": 3466,
+    "ev": [
+     29.20000000000664,
+     26.599999999975807
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 199.35235655738532,
+    "queue": 216.17877094972067,
+    "maxWait": 383.70000000001875,
+    "thr": 3122,
+    "ev": [
+     38.500000000008754,
+     278.09999999974707
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 135.7912977099254,
+    "queue": 148.268156424581,
+    "maxWait": 457.10000000003544,
+    "thr": 3418,
+    "ev": [
+     31.80000000000723,
+     95.89999999991278
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    49.2,
+    15.7,
+    83.3,
+    67.3
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5354696401320868,
+   "gainVsTuned": 0.31803272010891204,
+   "conflicts": 0
+  },
+  {
+   "seed": 5028,
+   "layout": "cross",
+   "load": 574,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.16,
+   "sensorNoise": 0.26,
+   "platoon": 0.02,
+   "smart": {
+    "delay": 17.119607843137395,
+    "queue": 8.150837988826815,
+    "maxWait": 115.29999999999772,
+    "thr": 1694,
+    "ev": [
+     22.000000000005002,
+     21.09999999998081
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 60.804081632654,
+    "queue": 29.70949720670391,
+    "maxWait": 388.60000000001986,
+    "thr": 1632,
+    "ev": [
+     44.79999999999484,
+     28.099999999974443
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 22.686911595866956,
+    "queue": 10.659217877094973,
+    "maxWait": 62.50000000000062,
+    "thr": 1698,
+    "ev": [
+     43.69999999999584,
+     31.199999999971624
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    7,
+    12.9,
+    10.6
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7184464038686583,
+   "gainVsTuned": 0.24539716343514106,
+   "conflicts": 0
+  },
+  {
+   "seed": 5029,
+   "layout": "grid",
+   "load": 370,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.11,
+   "sensorNoise": 1.98,
+   "platoon": 0.38,
+   "smart": {
+    "delay": 27.214455782312832,
+    "queue": 17.893854748603353,
+    "maxWait": 122.39999999999732,
+    "thr": 2274,
+    "ev": [
+     17.000000000003865,
+     30.39999999997235
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 57.95874067936973,
+    "queue": 38.58100558659218,
+    "maxWait": 103.09999999999842,
+    "thr": 2290,
+    "ev": [
+     16.700000000003797,
+     57.79999999994743
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 30.450042480883607,
+    "queue": 19.893854748603353,
+    "maxWait": 98.89999999999866,
+    "thr": 2278,
+    "ev": [
+     16.700000000003797,
+     83.09999999992442
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    7,
+    10.6,
+    7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5304512233475813,
+   "gainVsTuned": 0.10625885663713142,
+   "conflicts": 0
+  },
+  {
+   "seed": 5030,
+   "layout": "tee",
+   "load": 477,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.06,
+   "sensorNoise": 0.51,
+   "platoon": 0.4,
+   "smart": {
+    "delay": 7.806193353474381,
+    "queue": 2.8268156424581004,
+    "maxWait": 91.79999999999906,
+    "thr": 1302,
+    "ev": [
+     22.000000000005002,
+     20.699999999981173
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 19.65859491778793,
+    "queue": 7.318435754189944,
+    "maxWait": 76.69999999999992,
+    "thr": 1308,
+    "ev": [
+     29.20000000000664,
+     32.39999999997053
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 64.04020771513493,
+    "queue": 24.614525139664803,
+    "maxWait": 252.59999999998993,
+    "thr": 1270,
+    "ev": [
+     30.100000000006844,
+     228.699999999792
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    8.7,
+    7.8
+   ],
+   "tunedCycleMul": 0.8,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6029119382071907,
+   "gainVsTuned": 0.8781048089631741,
+   "conflicts": 0
+  },
+  {
+   "seed": 5031,
+   "layout": "cross",
+   "load": 523,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.1,
+   "sensorNoise": 1.58,
+   "platoon": 0.29,
+   "smart": {
+    "delay": 21.206164383561564,
+    "queue": 13.871508379888269,
+    "maxWait": 168.6999999999947,
+    "thr": 2278,
+    "ev": [
+     18.200000000004138,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 48.702845188284485,
+    "queue": 32.28491620111732,
+    "maxWait": 307.9000000000015,
+    "thr": 2266,
+    "ev": [
+     24.50000000000557,
+     63.799999999941974
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 30.724787775891407,
+    "queue": 20.00558659217877,
+    "maxWait": 113.59999999999782,
+    "thr": 2300,
+    "ev": [
+     36.000000000008185,
+     43.19999999996071
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    16.8,
+    7,
+    23.6,
+    13
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5645805845309685,
+   "gainVsTuned": 0.30980273848461704,
+   "conflicts": 0
+  },
+  {
+   "seed": 5032,
+   "layout": "corridor",
+   "load": 836,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.13,
+   "sensorNoise": 1.74,
+   "platoon": 0.07,
+   "smart": {
+    "delay": 42.23843762145328,
+    "queue": 60.787709497206706,
+    "maxWait": 135.59999999999658,
+    "thr": 4922,
+    "ev": [
+     25.500000000005798,
+     18.89999999998281
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 158.73910060976496,
+    "queue": 231.07262569832403,
+    "maxWait": 925.2000000001418,
+    "thr": 4226,
+    "ev": [
+     34.00000000000773,
+     37.99999999996544
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 60.56198762567612,
+    "queue": 86.67597765363128,
+    "maxWait": 158.3999999999953,
+    "thr": 4818,
+    "ev": [
+     38.00000000000864,
+     31.399999999971442
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    16.8,
+    14.9,
+    22.2,
+    22.8
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7339128326971576,
+   "gainVsTuned": 0.302558596944964,
+   "conflicts": 0
+  },
+  {
+   "seed": 5033,
+   "layout": "grid",
+   "load": 564,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.07,
+   "sensorNoise": 1.65,
+   "platoon": 0.32,
+   "smart": {
+    "delay": 37.59898354307836,
+    "queue": 43.452513966480446,
+    "maxWait": 185.89999999999372,
+    "thr": 3936,
+    "ev": [
+     34.200000000007776,
+     36.199999999967076
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 63.20748688602726,
+    "queue": 73.32960893854748,
+    "maxWait": 102.79999999999843,
+    "thr": 3910,
+    "ev": [
+     36.60000000000832,
+     105.49999999990405
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 41.367808880308985,
+    "queue": 47.43016759776536,
+    "maxWait": 129.49999999999693,
+    "thr": 3924,
+    "ev": [
+     82.20000000001869,
+     45.59999999995853
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    14.1,
+    11.6,
+    20.3,
+    7
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.4051498422825279,
+   "gainVsTuned": 0.0911052685467365,
+   "conflicts": 0
+  },
+  {
+   "seed": 5034,
+   "layout": "corridor",
+   "load": 618,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.06,
+   "sensorNoise": 0.39,
+   "platoon": 0.4,
+   "smart": {
+    "delay": 26.485832872163655,
+    "queue": 26.87150837988827,
+    "maxWait": 118.39999999999755,
+    "thr": 3500,
+    "ev": [
+     38.99999999996453,
+     21.299999999980628
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 90.97328285559884,
+    "queue": 93.24581005586592,
+    "maxWait": 303.70000000000056,
+    "thr": 3358,
+    "ev": [
+     102.29999999990696,
+     35.59999999996762
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 41.33186571271316,
+    "queue": 41.547486033519554,
+    "maxWait": 106.19999999999824,
+    "thr": 3468,
+    "ev": [
+     101.6999999999075,
+     18.99999999998272
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7.5,
+    7,
+    18.1,
+    12.9
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.708861414683645,
+   "gainVsTuned": 0.35919096766016667,
+   "conflicts": 0
+  },
+  {
+   "seed": 5035,
+   "layout": "cross",
+   "load": 951,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.18,
+   "sensorNoise": 0.87,
+   "platoon": 0.48,
+   "smart": {
+    "delay": 40.4189612015014,
+    "queue": 36.29608938547486,
+    "maxWait": 176.09999999999428,
+    "thr": 3064,
+    "ev": [
+     23.00000000000523,
+     25.999999999976353
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 109.50809319436665,
+    "queue": 99.07262569832402,
+    "maxWait": 383.20000000001863,
+    "thr": 2894,
+    "ev": [
+     33.0000000000075
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 81.191381418092,
+    "queue": 73.69832402234637,
+    "maxWait": 154.4999999999955,
+    "thr": 3062,
+    "ev": [
+     24.600000000005593,
+     85.79999999992197
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    42.9,
+    42.9,
+    50,
+    27.4
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6309043466790941,
+   "gainVsTuned": 0.502176702803399,
+   "conflicts": 0
+  },
+  {
+   "seed": 5036,
+   "layout": "cross",
+   "load": 811,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.08,
+   "sensorNoise": 1.43,
+   "platoon": 0.48,
+   "smart": {
+    "delay": 47.968800497202736,
+    "queue": 43.16201117318436,
+    "maxWait": 266.5999999999921,
+    "thr": 3110,
+    "ev": [
+     18.800000000004275,
+     21.699999999980264
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 105.22141104295162,
+    "queue": 95.26256983240224,
+    "maxWait": 383.5000000000187,
+    "thr": 2940,
+    "ev": [
+     32.000000000007276,
+     81.49999999992588
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 84.80828220858842,
+    "queue": 76.84357541899442,
+    "maxWait": 338.3000000000084,
+    "thr": 3062,
+    "ev": [
+     52.70000000001198,
+     36.299999999966985
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    30.5,
+    13,
+    31,
+    26
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5441155937585578,
+   "gainVsTuned": 0.43438542500811317,
+   "conflicts": 0
+  },
+  {
+   "seed": 5037,
+   "layout": "corridor",
+   "load": 833,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.13,
+   "sensorNoise": 0.63,
+   "platoon": 0.19,
+   "smart": {
+    "delay": 37.76952931461588,
+    "queue": 51.167597765363126,
+    "maxWait": 187.79999999999362,
+    "thr": 4650,
+    "ev": [
+     20.700000000004707,
+     23.499999999978627
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 134.89204081633125,
+    "queue": 183.44692737430168,
+    "maxWait": 1160.3000000000402,
+    "thr": 4190,
+    "ev": [
+     24.50000000000557,
+     47.29999999995698
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 76.96907597535846,
+    "queue": 104.15642458100558,
+    "maxWait": 164.19999999999496,
+    "thr": 4500,
+    "ev": [
+     45.20000000001028,
+     22.0999999999799
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    19.4,
+    15.1,
+    32.9,
+    15.4
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7200017948720725,
+   "gainVsTuned": 0.5092895577087642,
+   "conflicts": 0
+  },
+  {
+   "seed": 5038,
+   "layout": "cross",
+   "load": 458,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.09,
+   "sensorNoise": 0.18,
+   "platoon": 0.44,
+   "smart": {
+    "delay": 15.114906832298246,
+    "queue": 6.776536312849162,
+    "maxWait": 100.69999999999855,
+    "thr": 1578,
+    "ev": [
+     23.300000000005298,
+     18.299999999983356
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 30.622671568627457,
+    "queue": 13.743016759776536,
+    "maxWait": 100.89999999999854,
+    "thr": 1574,
+    "ev": [
+     31.80000000000723,
+     22.799999999979264
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 19.713967861557606,
+    "queue": 8.759776536312849,
+    "maxWait": 56.20000000000053,
+    "thr": 1584,
+    "ev": [
+     28.10000000000639,
+     24.699999999977535
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    8.7,
+    7,
+    19.3,
+    7.1
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5064144942930688,
+   "gainVsTuned": 0.2332894657004877,
+   "conflicts": 0
+  },
+  {
+   "seed": 5039,
+   "layout": "grid",
+   "load": 711,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.05,
+   "sensorNoise": 1.46,
+   "platoon": 0.27,
+   "smart": {
+    "delay": 49.135051546391544,
+    "queue": 74.17877094972067,
+    "maxWait": 177.99999999999417,
+    "thr": 5186,
+    "ev": [
+     29.60000000000673,
+     37.5999999999658
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 132.67299455535854,
+    "queue": 203.03351955307264,
+    "maxWait": 430.6000000000294,
+    "thr": 4766,
+    "ev": [
+     81.30000000001849,
+     101.6999999999075
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 87.57480029048506,
+    "queue": 133.7150837988827,
+    "maxWait": 186.99999999999366,
+    "thr": 5148,
+    "ev": [
+     74.20000000001687,
+     108.69999999990114
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    22.1,
+    15.5,
+    27,
+    20.9
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6296529545363532,
+   "gainVsTuned": 0.4389361850279888,
+   "conflicts": 0
+  },
+  {
+   "seed": 5040,
+   "layout": "grid",
+   "load": 668,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.17,
+   "sensorNoise": 0.37,
+   "platoon": 0.14,
+   "smart": {
+    "delay": 42.218667157584605,
+    "queue": 63.68156424581006,
+    "maxWait": 184.7999999999938,
+    "thr": 5236,
+    "ev": [
+     44.60000000001014,
+     31.299999999971533
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 83.57838229960045,
+    "queue": 127.85474860335195,
+    "maxWait": 236.09999999999087,
+    "thr": 5112,
+    "ev": [
+     79.10000000001799,
+     112.29999999989786
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 60.99197665937247,
+    "queue": 92.6536312849162,
+    "maxWait": 144.49999999999608,
+    "thr": 5224,
+    "ev": [
+     165.7999999999563,
+     110.99999999989905
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    22.1,
+    11.6,
+    22,
+    10.5
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.4948613984146659,
+   "gainVsTuned": 0.30779965710298096,
+   "conflicts": 0
+  },
+  {
+   "seed": 5041,
+   "layout": "cross",
+   "load": 367,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.16,
+   "sensorNoise": 0.45,
+   "platoon": 0.06,
+   "smart": {
+    "delay": 16.25781990521328,
+    "queue": 5.597765363128492,
+    "maxWait": 133.6999999999967,
+    "thr": 1234,
+    "ev": [
+     26.500000000006025,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 37.05261538461514,
+    "queue": 13.312849162011172,
+    "maxWait": 180.69999999999402,
+    "thr": 1224,
+    "ev": [
+     34.10000000000775,
+     33.199999999969805
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 19.31185647425911,
+    "queue": 6.770949720670391,
+    "maxWait": 56.000000000000526,
+    "thr": 1250,
+    "ev": [
+     32.80000000000746,
+     35.49999999996771
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7.2,
+    7,
+    16.5,
+    12.6
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5612234187397255,
+   "gainVsTuned": 0.1581430854727287,
+   "conflicts": 0
+  },
+  {
+   "seed": 5042,
+   "layout": "cross",
+   "load": 561,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.07,
+   "sensorNoise": 1.99,
+   "platoon": 0.43,
+   "smart": {
+    "delay": 18.69661538461539,
+    "queue": 10.379888268156424,
+    "maxWait": 124.4999999999972,
+    "thr": 1904,
+    "ev": [
+     20.900000000004752,
+     20.9999999999809
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 28.217979797979822,
+    "queue": 15.452513966480447,
+    "maxWait": 137.89999999999645,
+    "thr": 1920,
+    "ev": [
+     32.000000000007276,
+     18.99999999998272
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 21.817838939857378,
+    "queue": 11.754189944134078,
+    "maxWait": 135.4999999999966,
+    "thr": 1918,
+    "ev": [
+     28.000000000006366,
+     72.29999999993424
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    15.1,
+    7,
+    18.5,
+    10.4
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.33742190197634503,
+   "gainVsTuned": 0.14305832781357908,
+   "conflicts": 0
+  },
+  {
+   "seed": 5043,
+   "layout": "cross",
+   "load": 492,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.08,
+   "sensorNoise": 1.69,
+   "platoon": 0.02,
+   "smart": {
+    "delay": 16.869522776572786,
+    "queue": 8.64804469273743,
+    "maxWait": 119.69999999999747,
+    "thr": 1810,
+    "ev": [
+     19.200000000004366,
+     23.09999999997899
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 46.0818086225023,
+    "queue": 24.318435754189945,
+    "maxWait": 270.8999999999931,
+    "thr": 1814,
+    "ev": [
+     28.200000000006412,
+     29.49999999997317
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 21.906216505895028,
+    "queue": 11.474860335195531,
+    "maxWait": 50.70000000000045,
+    "thr": 1828,
+    "ev": [
+     44.10000000001003,
+     22.0999999999799
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    7,
+    10,
+    7
+   ],
+   "tunedCycleMul": 0.8,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6339222942665668,
+   "gainVsTuned": 0.22992075002850687,
+   "conflicts": 0
+  },
+  {
+   "seed": 5044,
+   "layout": "grid",
+   "load": 743,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.13,
+   "sensorNoise": 1.45,
+   "platoon": 0.01,
+   "smart": {
+    "delay": 55.19118153634148,
+    "queue": 89.35195530726257,
+    "maxWait": 189.39999999999353,
+    "thr": 5482,
+    "ev": [
+     37.000000000008356,
+     68.29999999993788
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 144.98744500846772,
+    "queue": 237.82122905027933,
+    "maxWait": 410.2000000000248,
+    "thr": 5068,
+    "ev": [
+     60.300000000013654,
+     192.79999999982465
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 83.41319986426788,
+    "queue": 136.24581005586592,
+    "maxWait": 229.99999999999122,
+    "thr": 5462,
+    "ev": [
+     101.90000000002311
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    19.9,
+    14,
+    24.8,
+    18.9
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6193382017793462,
+   "gainVsTuned": 0.33833995547287476,
+   "conflicts": 0
+  },
+  {
+   "seed": 5045,
+   "layout": "tee",
+   "load": 552,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.06,
+   "sensorNoise": 1.48,
+   "platoon": 0.47,
+   "smart": {
+    "delay": 9.2540000000001,
+    "queue": 3.798882681564246,
+    "maxWait": 81.09999999999967,
+    "thr": 1380,
+    "ev": [
+     19.100000000004343,
+     19.09999999998263
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 19.84548022598883,
+    "queue": 7.759776536312849,
+    "maxWait": 85.19999999999943,
+    "thr": 1380,
+    "ev": [
+     19.100000000004343,
+     19.09999999998263
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 91.4235704323623,
+    "queue": 36.41899441340782,
+    "maxWait": 266.099999999992,
+    "thr": 1304,
+    "ev": [
+     41.100000000009345,
+     32.29999999997062
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    15.1,
+    26.1,
+    15.8
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.533697351002802,
+   "gainVsTuned": 0.8987788383648124,
+   "conflicts": 0
+  },
+  {
+   "seed": 5046,
+   "layout": "cross",
+   "load": 786,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.09,
+   "sensorNoise": 1.43,
+   "platoon": 0.28,
+   "smart": {
+    "delay": 28.60897035881412,
+    "queue": 20.441340782122904,
+    "maxWait": 188.79999999999356,
+    "thr": 2462,
+    "ev": [
+     24.700000000005616,
+     16.69999999998481
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 115.45295454546188,
+    "queue": 84.67039106145252,
+    "maxWait": 480.90000000004085,
+    "thr": 2300,
+    "ev": [
+     42.70000000000971,
+     32.59999999997035
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 42.15780525502263,
+    "queue": 30.162011173184357,
+    "maxWait": 166.69999999999482,
+    "thr": 2470,
+    "ev": [
+     19.100000000004343,
+     30.299999999972442
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    14.4,
+    15.4,
+    31.1,
+    19.8
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7522023540112283,
+   "gainVsTuned": 0.3213837820600094,
+   "conflicts": 0
+  },
+  {
+   "seed": 5047,
+   "layout": "corridor",
+   "load": 789,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.1,
+   "sensorNoise": 1.18,
+   "platoon": 0.14,
+   "smart": {
+    "delay": 40.88454670329691,
+    "queue": 66.0391061452514,
+    "maxWait": 203.59999999999272,
+    "thr": 5580,
+    "ev": [
+     24.200000000005502,
+     18.99999999998272
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 127.40131935048078,
+    "queue": 208.99441340782124,
+    "maxWait": 1440.2999999997855,
+    "thr": 5148,
+    "ev": [
+     658.0999999997596,
+     20.89999999998099
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 85.84949290060824,
+    "queue": 140.70391061452514,
+    "maxWait": 334.10000000000747,
+    "thr": 5550,
+    "ev": [
+     50.80000000001155,
+     86.29999999992151
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    23.7,
+    9.3,
+    31.7,
+    26.3
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6790885140614313,
+   "gainVsTuned": 0.5237648433097821,
+   "conflicts": 0
+  },
+  {
+   "seed": 5048,
+   "layout": "corridor",
+   "load": 555,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.18,
+   "sensorNoise": 0.54,
+   "platoon": 0.1,
+   "smart": {
+    "delay": 23.886707566461975,
+    "queue": 26.12849162011173,
+    "maxWait": 149.89999999999577,
+    "thr": 3784,
+    "ev": [
+     16.700000000003797,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 68.71861515303506,
+    "queue": 75.8659217877095,
+    "maxWait": 255.39999999998977,
+    "thr": 3688,
+    "ev": [
+     27.40000000000623,
+     29.299999999973352
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 36.462151192288054,
+    "queue": 39.64804469273743,
+    "maxWait": 97.79999999999872,
+    "thr": 3742,
+    "ev": [
+     28.300000000006435,
+     25.799999999976535
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    15.5,
+    9.2,
+    11.3,
+    8.9
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6523982982883644,
+   "gainVsTuned": 0.3448903373667611,
+   "conflicts": 0
+  },
+  {
+   "seed": 5049,
+   "layout": "cross",
+   "load": 616,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.18,
+   "sensorNoise": 1.78,
+   "platoon": 0.5,
+   "smart": {
+    "delay": 20.740595009596927,
+    "queue": 12.039106145251397,
+    "maxWait": 97.49999999999874,
+    "thr": 2032,
+    "ev": [
+     21.20000000000482,
+     18.599999999983083
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 43.543820224718694,
+    "queue": 25.8268156424581,
+    "maxWait": 103.4999999999984,
+    "thr": 2044,
+    "ev": [
+     37.30000000000848,
+     34.49999999996862
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 28.89429657794684,
+    "queue": 16.81564245810056,
+    "maxWait": 68.3000000000004,
+    "thr": 2018,
+    "ev": [
+     25.60000000000582,
+     36.199999999967076
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.5,
+    12.2,
+    21.3,
+    11.3
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5236845342792631,
+   "gainVsTuned": 0.28219069276713626,
+   "conflicts": 0
+  },
+  {
+   "seed": 5050,
+   "layout": "cross",
+   "load": 935,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.1,
+   "sensorNoise": 0.74,
+   "platoon": 0.46,
+   "smart": {
+    "delay": 89.44273809523877,
+    "queue": 83.6536312849162,
+    "maxWait": 437.700000000031,
+    "thr": 3098,
+    "ev": [
+     18.800000000004275,
+     23.499999999978627
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 156.92774498229844,
+    "queue": 147.77653631284917,
+    "maxWait": 289.09999999999724,
+    "thr": 2872,
+    "ev": [
+     56.00000000001273,
+     80.49999999992679
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 126.03428405122072,
+    "queue": 120.44692737430168,
+    "maxWait": 174.89999999999435,
+    "thr": 3116,
+    "ev": [
+     46.200000000010505,
+     110.69999999989932
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    61.2,
+    21,
+    51.4,
+    41.2
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.43003872192690995,
+   "gainVsTuned": 0.29033009733376225,
+   "conflicts": 0
+  },
+  {
+   "seed": 5051,
+   "layout": "cross",
+   "load": 1141,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.04,
+   "sensorNoise": 1.13,
+   "platoon": 0.24,
+   "smart": {
+    "delay": 183.453849658323,
+    "queue": 223.50279329608938,
+    "maxWait": 341.50000000000915,
+    "thr": 3556,
+    "ev": [
+     37.30000000000848,
+     449.4999999995912
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 236.47971014493993,
+    "queue": 290.10614525139664,
+    "maxWait": 481.2000000000409,
+    "thr": 3318,
+    "ev": [
+     72.80000000001655,
+     422.8999999996154
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 257.4758374274363,
+    "queue": 320.1340782122905,
+    "maxWait": 211.59999999999226,
+    "thr": 3364,
+    "ev": [
+     73.70000000001676,
+     109.09999999990077
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    55.4,
+    52.7,
+    78.4,
+    57.4
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.2242300637721394,
+   "gainVsTuned": 0.2874910069570109,
+   "conflicts": 0
+  },
+  {
+   "seed": 5052,
+   "layout": "grid",
+   "load": 867,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.18,
+   "sensorNoise": 1.1,
+   "platoon": 0.47,
+   "smart": {
+    "delay": 66.90252345519168,
+    "queue": 115.17877094972067,
+    "maxWait": 216.59999999999198,
+    "thr": 5834,
+    "ev": [
+     32.300000000007344,
+     48.69999999995571
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 173.52829949239575,
+    "queue": 303.6703910614525,
+    "maxWait": 1109.6000000000863,
+    "thr": 5190,
+    "ev": [
+     40.400000000009186,
+     126.89999999988459
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 98.37547892720129,
+    "queue": 170.79888268156424,
+    "maxWait": 192.99999999999332,
+    "thr": 5766,
+    "ev": [
+     41.60000000000946,
+     129.3999999998823
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    21.3,
+    13.1,
+    26,
+    20.2
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6144575631127911,
+   "gainVsTuned": 0.31992683354863116,
+   "conflicts": 0
+  },
+  {
+   "seed": 5053,
+   "layout": "grid",
+   "load": 865,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.16,
+   "sensorNoise": 0.61,
+   "platoon": 0.37,
+   "smart": {
+    "delay": 95.13016653016614,
+    "queue": 193.9608938547486,
+    "maxWait": 302.80000000000035,
+    "thr": 6322,
+    "ev": [
+     28.50000000000648,
+     49.19999999995525
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 164.1790230664926,
+    "queue": 335.52513966480444,
+    "maxWait": 1024.7000000001635,
+    "thr": 5756,
+    "ev": [
+     123.3999999999802,
+     138.99999999987358
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 129.83381314502793,
+    "queue": 264.8882681564246,
+    "maxWait": 288.3999999999971,
+    "thr": 6058,
+    "ev": [
+     50.30000000001144,
+     155.8999999998582
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    24.9,
+    17.1,
+    36.1,
+    20.6
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.4205705165413345,
+   "gainVsTuned": 0.26729282437462476,
+   "conflicts": 0
+  },
+  {
+   "seed": 5054,
+   "layout": "cross",
+   "load": 1029,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.16,
+   "sensorNoise": 0.73,
+   "platoon": 0.11,
+   "smart": {
+    "delay": 168.89668008049134,
+    "queue": 186.68715083798884,
+    "maxWait": 236.59999999999084,
+    "thr": 3400,
+    "ev": [
+     25.300000000005753,
+     53.099999999951706
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 253.40665342603089,
+    "queue": 283.66480446927375,
+    "maxWait": 481.40000000004096,
+    "thr": 3062,
+    "ev": [
+     73.40000000001669
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 216.27522080471408,
+    "queue": 244.99441340782124,
+    "maxWait": 208.89999999999242,
+    "thr": 3352,
+    "ev": [
+     161.00000000003655,
+     51.29999999995334
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    45.9,
+    46.7,
+    71.5,
+    71.9
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.3334954793134819,
+   "gainVsTuned": 0.21906596857438076,
+   "conflicts": 0
+  },
+  {
+   "seed": 5055,
+   "layout": "corridor",
+   "load": 574,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.07,
+   "sensorNoise": 1.15,
+   "platoon": 0.25,
+   "smart": {
+    "delay": 24.596246458923446,
+    "queue": 19.46927374301676,
+    "maxWait": 135.69999999999658,
+    "thr": 2718,
+    "ev": [
+     25.500000000005798,
+     20.699999999981173
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 96.63829639889329,
+    "queue": 77.43575418994413,
+    "maxWait": 381.90000000001834,
+    "thr": 2592,
+    "ev": [
+     41.100000000009345,
+     16.69999999998481
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 33.135173389950424,
+    "queue": 26.139664804469273,
+    "maxWait": 73.6000000000001,
+    "thr": 2716,
+    "ev": [
+     34.500000000007844,
+     18.7999999999829
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    7,
+    15.6,
+    12.2
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7454813735809489,
+   "gainVsTuned": 0.257699781152096,
+   "conflicts": 0
+  },
+  {
+   "seed": 5056,
+   "layout": "cross",
+   "load": 865,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.1,
+   "sensorNoise": 1.38,
+   "platoon": 0.11,
+   "smart": {
+    "delay": 61.19038461538436,
+    "queue": 54.832402234636874,
+    "maxWait": 235.29999999999092,
+    "thr": 3088,
+    "ev": [
+     18.60000000000423,
+     21.699999999980264
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 96.64018404908118,
+    "queue": 87.56983240223464,
+    "maxWait": 473.90000000003926,
+    "thr": 2988,
+    "ev": [
+     68.30000000001553,
+     113.39999999989686
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 83.24285714285651,
+    "queue": 74.98882681564245,
+    "maxWait": 224.39999999999154,
+    "thr": 3062,
+    "ev": [
+     18.500000000004206,
+     36.09999999996717
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    55.4,
+    24.4,
+    44.2,
+    20.3
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.3668225571227466,
+   "gainVsTuned": 0.264917294821188,
+   "conflicts": 0
+  },
+  {
+   "seed": 5057,
+   "layout": "cross",
+   "load": 760,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.12,
+   "sensorNoise": 0.53,
+   "platoon": 0.32,
+   "smart": {
+    "delay": 32.856010230178676,
+    "queue": 28.58100558659218,
+    "maxWait": 249.4999999999901,
+    "thr": 3030,
+    "ev": [
+     25.800000000005866,
+     20.9999999999809
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 75.14510664994059,
+    "queue": 66.54189944134079,
+    "maxWait": 472.60000000003896,
+    "thr": 2926,
+    "ev": [
+     27.40000000000623,
+     17.89999999998372
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 54.82501587301551,
+    "queue": 48.55307262569833,
+    "maxWait": 157.79999999999532,
+    "thr": 2982,
+    "ev": [
+     28.10000000000639,
+     28.39999999997417
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    26.6,
+    11.3,
+    31.5,
+    18.7
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5627658047883727,
+   "gainVsTuned": 0.40071134121914276,
+   "conflicts": 0
+  },
+  {
+   "seed": 5058,
+   "layout": "cross",
+   "load": 649,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.17,
+   "sensorNoise": 0.32,
+   "platoon": 0.33,
+   "smart": {
+    "delay": 20.584364820846815,
+    "queue": 13.972067039106145,
+    "maxWait": 138.9999999999964,
+    "thr": 2394,
+    "ev": [
+     18.800000000004275,
+     22.399999999979627
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 60.732105684549126,
+    "queue": 42.022346368715084,
+    "maxWait": 286.7999999999967,
+    "thr": 2348,
+    "ev": [
+     41.39999999999736,
+     39.599999999963984
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 29.1013854930724,
+    "queue": 20.134078212290504,
+    "maxWait": 74.50000000000004,
+    "thr": 2392,
+    "ev": [
+     24.700000000005616,
+     48.29999999995607
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    17.6,
+    16.2,
+    22.7,
+    11.1
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6610628828223934,
+   "gainVsTuned": 0.2926671884489165,
+   "conflicts": 0
+  },
+  {
+   "seed": 5059,
+   "layout": "grid",
+   "load": 845,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.14,
+   "sensorNoise": 1.67,
+   "platoon": 0.31,
+   "smart": {
+    "delay": 68.27541625856932,
+    "queue": 116.3463687150838,
+    "maxWait": 189.7999999999935,
+    "thr": 5566,
+    "ev": [
+     33.70000000000766,
+     49.099999999955344
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 177.35257270694623,
+    "queue": 307.81564245810057,
+    "maxWait": 1101.6000000000936,
+    "thr": 4938,
+    "ev": [
+     107.10000000002435
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 109.7543540669838,
+    "queue": 190.9050279329609,
+    "maxWait": 195.79999999999316,
+    "thr": 5448,
+    "ev": [
+     107.80000000002451,
+     51.29999999995334
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    33.8,
+    26.8,
+    32.1,
+    21.2
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6150300206166943,
+   "gainVsTuned": 0.37792521454866024,
+   "conflicts": 0
+  },
+  {
+   "seed": 5060,
+   "layout": "corridor",
+   "load": 778,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.07,
+   "sensorNoise": 1.58,
+   "platoon": 0.39,
+   "smart": {
+    "delay": 34.538938053097304,
+    "queue": 48.150837988826815,
+    "maxWait": 274.899999999994,
+    "thr": 4784,
+    "ev": [
+     25.899999999976444,
+     20.09999999998172
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 133.6337672583898,
+    "queue": 187.87150837988827,
+    "maxWait": 384.700000000019,
+    "thr": 4346,
+    "ev": [
+     36.79999999996653,
+     40.29999999996335
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 80.59385229540845,
+    "queue": 112.25139664804469,
+    "maxWait": 197.89999999999304,
+    "thr": 4604,
+    "ev": [
+     36.69999999996662,
+     31.59999999997126
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    23.5,
+    16.3,
+    20.4,
+    16.1
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7415403399777396,
+   "gainVsTuned": 0.5714445076220158,
+   "conflicts": 0
+  },
+  {
+   "seed": 5061,
+   "layout": "cross",
+   "load": 654,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.08,
+   "sensorNoise": 1.81,
+   "platoon": 0.07,
+   "smart": {
+    "delay": 27.669164882226806,
+    "queue": 21.564245810055866,
+    "maxWait": 173.39999999999444,
+    "thr": 2690,
+    "ev": [
+     23.499999999978627,
+     26.099999999976262
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 69.84146170063441,
+    "queue": 55.167597765363126,
+    "maxWait": 288.8999999999972,
+    "thr": 2582,
+    "ev": [
+     30.49999999997226,
+     23.09999999997899
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 43.87831325301155,
+    "queue": 34.502793296089386,
+    "maxWait": 152.59999999999562,
+    "thr": 2670,
+    "ev": [
+     90.89999999991733,
+     25.799999999976535
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    19.2,
+    13.7,
+    29.9,
+    15.1
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6038289547714968,
+   "gainVsTuned": 0.36941138273295504,
+   "conflicts": 0
+  },
+  {
+   "seed": 5062,
+   "layout": "tee",
+   "load": 771,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.1,
+   "sensorNoise": 1.46,
+   "platoon": 0.6,
+   "smart": {
+    "delay": 50.195063694267056,
+    "queue": 35.100558659217874,
+    "maxWait": 229.29999999999126,
+    "thr": 2364,
+    "ev": [
+     28.600000000006503,
+     28.39999999997417
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 176.37750000000827,
+    "queue": 125.37430167597765,
+    "maxWait": 118.19999999999756,
+    "thr": 2108,
+    "ev": [
+     47.5000000000108,
+     464.9999999995771
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 195.656996855356,
+    "queue": 138.16759776536313,
+    "maxWait": 430.70000000002943,
+    "thr": 2058,
+    "ev": [
+     203.50000000004627,
+     264.59999999975935
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.1,
+    42,
+    34.6
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7154111851326574,
+   "gainVsTuned": 0.7434537762461164,
+   "conflicts": 0
+  },
+  {
+   "seed": 5063,
+   "layout": "grid",
+   "load": 925,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.05,
+   "sensorNoise": 1,
+   "platoon": 0.49,
+   "smart": {
+    "delay": 94.82707261292032,
+    "queue": 184.24022346368716,
+    "maxWait": 293.7999999999983,
+    "thr": 6124,
+    "ev": [
+     61.50000000001398,
+     58.89999999994643
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 223.75815064644755,
+    "queue": 441.8826815642458,
+    "maxWait": 1122.5000000000746,
+    "thr": 5172,
+    "ev": [
+     256.3000000000583,
+     147.29999999986603
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 147.8385593220343,
+    "queue": 290.16201117318434,
+    "maxWait": 333.0000000000072,
+    "thr": 5660,
+    "ev": [
+     235.80000000005361,
+     184.09999999983256
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    22.7,
+    16.6,
+    29.2,
+    27.8
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.576207291940157,
+   "gainVsTuned": 0.3585768621678729,
+   "conflicts": 0
+  },
+  {
+   "seed": 5064,
+   "layout": "tee",
+   "load": 910,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.08,
+   "sensorNoise": 1.38,
+   "platoon": 0.46,
+   "smart": {
+    "delay": 91.88218724109461,
+    "queue": 61.64804469273743,
+    "maxWait": 194.8999999999932,
+    "thr": 2078,
+    "ev": [
+     37.50000000000853,
+     266.2999999997578
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 121.02444444444795,
+    "queue": 81.6536312849162,
+    "maxWait": 308.8000000000017,
+    "thr": 2006,
+    "ev": [
+     109.79999999997938,
+     235.69999999978563
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 156.21276595745863,
+    "queue": 105.95530726256983,
+    "maxWait": 366.7000000000149,
+    "thr": 1988,
+    "ev": [],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.9,
+    37.4,
+    26.1
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.24079645510564662,
+   "gainVsTuned": 0.41181383814612915,
+   "conflicts": 0
+  },
+  {
+   "seed": 5065,
+   "layout": "cross",
+   "load": 429,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.16,
+   "sensorNoise": 0.73,
+   "platoon": 0.41,
+   "smart": {
+    "delay": 20.65069060773487,
+    "queue": 8.335195530726256,
+    "maxWait": 153.89999999999554,
+    "thr": 1416,
+    "ev": [
+     18.199999999983447,
+     25.19999999997708
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 38.82964480874291,
+    "queue": 15.804469273743017,
+    "maxWait": 152.39999999999563,
+    "thr": 1396,
+    "ev": [
+     18.199999999983447,
+     18.199999999983447
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 23.062021857923604,
+    "queue": 9.206703910614525,
+    "maxWait": 109.29999999999806,
+    "thr": 1438,
+    "ev": [
+     28.899999999973716,
+     34.299999999968804
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    10.7,
+    11.2,
+    10.7,
+    10.6
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.46817204459503214,
+   "gainVsTuned": 0.10455853632626122,
+   "conflicts": 0
+  },
+  {
+   "seed": 5066,
+   "layout": "corridor",
+   "load": 547,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.17,
+   "sensorNoise": 0.72,
+   "platoon": 0.04,
+   "smart": {
+    "delay": 25.679877675840835,
+    "queue": 23.553072625698324,
+    "maxWait": 172.59999999999448,
+    "thr": 3176,
+    "ev": [
+     28.50000000000648,
+     27.29999999997517
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 72.63309438470688,
+    "queue": 67.37988826815642,
+    "maxWait": 274.3999999999939,
+    "thr": 3100,
+    "ev": [
+     46.30000000001053,
+     29.899999999972806
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 37.69446808510635,
+    "queue": 34.23463687150838,
+    "maxWait": 118.69999999999753,
+    "thr": 3148,
+    "ev": [
+     83.1000000000189,
+     29.899999999972806
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    9.1,
+    7,
+    18.7,
+    10.7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6464438436310402,
+   "gainVsTuned": 0.3187361705738636,
+   "conflicts": 0
+  },
+  {
+   "seed": 5067,
+   "layout": "tee",
+   "load": 668,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.09,
+   "sensorNoise": 1.13,
+   "platoon": 0.18,
+   "smart": {
+    "delay": 16.896280087527458,
+    "queue": 8.558659217877095,
+    "maxWait": 90.69999999999912,
+    "thr": 1796,
+    "ev": [
+     24.700000000005616,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 45.72766884531593,
+    "queue": 23.329608938547487,
+    "maxWait": 391.8000000000206,
+    "thr": 1726,
+    "ev": [
+     27.80000000000632,
+     18.199999999983447
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 67.93242655060155,
+    "queue": 34.63128491620112,
+    "maxWait": 271.3999999999932,
+    "thr": 1664,
+    "ev": [
+     22.800000000005184,
+     28.899999999973716
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.5,
+    25,
+    18.5
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6305020458251895,
+   "gainVsTuned": 0.7512781311448996,
+   "conflicts": 0
+  },
+  {
+   "seed": 5068,
+   "layout": "tee",
+   "load": 559,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.06,
+   "sensorNoise": 0.39,
+   "platoon": 0.38,
+   "smart": {
+    "delay": 11.332922318125863,
+    "queue": 4.988826815642458,
+    "maxWait": 132.59999999999675,
+    "thr": 1598,
+    "ev": [
+     18.200000000004138,
+     20.199999999981628
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 33.772616136919076,
+    "queue": 15.385474860335195,
+    "maxWait": 117.19999999999762,
+    "thr": 1554,
+    "ev": [
+     18.200000000004138,
+     25.999999999976353
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 86.13690621194057,
+    "queue": 39.3463687150838,
+    "maxWait": 200.89999999999287,
+    "thr": 1468,
+    "ev": [
+     18.200000000004138,
+     19.09999999998263
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    17.4,
+    25.5,
+    14.1
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6644345740886476,
+   "gainVsTuned": 0.8684312820541625,
+   "conflicts": 0
+  },
+  {
+   "seed": 5069,
+   "layout": "grid",
+   "load": 427,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.2,
+   "sensorNoise": 0.4,
+   "platoon": 0.23,
+   "smart": {
+    "delay": 28.302271293375252,
+    "queue": 25.22905027932961,
+    "maxWait": 133.7999999999967,
+    "thr": 3048,
+    "ev": [
+     35.09999999996808,
+     28.899999999973716
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 58.150963331261224,
+    "queue": 51.77653631284916,
+    "maxWait": 106.69999999999821,
+    "thr": 3016,
+    "ev": [
+     89.09999999991896,
+     34.49999999996862
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 35.27159019484598,
+    "queue": 30.921787709497206,
+    "maxWait": 106.69999999999821,
+    "thr": 3038,
+    "ev": [
+     71.7999999999347,
+     47.29999999995698
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    10.5,
+    7,
+    9.8,
+    7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5132966046985449,
+   "gainVsTuned": 0.19759015295230742,
+   "conflicts": 0
+  },
+  {
+   "seed": 5070,
+   "layout": "tee",
+   "load": 601,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.19,
+   "sensorNoise": 1.95,
+   "platoon": 0.54,
+   "smart": {
+    "delay": 50.340123456789655,
+    "queue": 27.307262569832403,
+    "maxWait": 170.6999999999946,
+    "thr": 1766,
+    "ev": [
+     29.60000000000673,
+     24.899999999977354
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 84.5492339121567,
+    "queue": 45.98882681564246,
+    "maxWait": 122.7999999999973,
+    "thr": 1730,
+    "ev": [
+     26.500000000006025,
+     28.999999999973625
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 148.64943934761888,
+    "queue": 81.02234636871508,
+    "maxWait": 266.099999999992,
+    "thr": 1614,
+    "ev": [
+     28.600000000006503,
+     28.999999999973625
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.1,
+    29.1,
+    14.8
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.40460580034242477,
+   "gainVsTuned": 0.6613500617444743,
+   "conflicts": 0
+  },
+  {
+   "seed": 5071,
+   "layout": "cross",
+   "load": 1127,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.1,
+   "sensorNoise": 1.18,
+   "platoon": 0.3,
+   "smart": {
+    "delay": 225.28572577403287,
+    "queue": 311.47486033519556,
+    "maxWait": 336.70000000000806,
+    "thr": 3858,
+    "ev": [
+     34.500000000007844,
+     176.59999999983938
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 304.75298977185247,
+    "queue": 430.5754189944134,
+    "maxWait": 386.40000000001936,
+    "thr": 3602,
+    "ev": [
+     45.20000000001028,
+     296.9999999997299
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 305.2639629200653,
+    "queue": 438.98324022346367,
+    "maxWait": 536.2000000000534,
+    "thr": 3692,
+    "ev": [
+     115.10000000002617,
+     160.2999999998542
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    67.8,
+    20.7,
+    111.7,
+    77.4
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.260759587813433,
+   "gainVsTuned": 0.2619969824835665,
+   "conflicts": 0
+  },
+  {
+   "seed": 5072,
+   "layout": "cross",
+   "load": 909,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.09,
+   "sensorNoise": 0.99,
+   "platoon": 0.24,
+   "smart": {
+    "delay": 48.99255813953434,
+    "queue": 46.402234636871505,
+    "maxWait": 263.8999999999915,
+    "thr": 3162,
+    "ev": [
+     19.500000000004434,
+     21.99999999997999
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 98.65997706422687,
+    "queue": 95.55307262569832,
+    "maxWait": 378.80000000001763,
+    "thr": 3052,
+    "ev": [
+     34.70000000000789,
+     88.09999999991987
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 75.32764976958532,
+    "queue": 72.70391061452514,
+    "maxWait": 204.89999999999264,
+    "thr": 3134,
+    "ev": [
+     35.70000000000812,
+     36.69999999996662
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    30.2,
+    10.1,
+    30.8,
+    23
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5034201345126954,
+   "gainVsTuned": 0.34960723865148613,
+   "conflicts": 0
+  },
+  {
+   "seed": 5073,
+   "layout": "corridor",
+   "load": 938,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.19,
+   "sensorNoise": 0.31,
+   "platoon": 0.53,
+   "smart": {
+    "delay": 30.41857255520491,
+    "queue": 43.18994413407821,
+    "maxWait": 146.29999999999598,
+    "thr": 4898,
+    "ev": [
+     43.20000000000982,
+     47.69999999995662
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 115.09887857695668,
+    "queue": 165.29608938547486,
+    "maxWait": 480.7000000000408,
+    "thr": 4604,
+    "ev": [
+     80.60000000001833,
+     141.79999999987103
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 69.3158711680249,
+    "queue": 98.97765363128492,
+    "maxWait": 331.1000000000068,
+    "thr": 4866,
+    "ev": [
+     48.10000000001094,
+     113.39999999989686
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    17.6,
+    8.3,
+    34.4,
+    20
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7357179068007458,
+   "gainVsTuned": 0.5611600627298058,
+   "conflicts": 0
+  },
+  {
+   "seed": 5074,
+   "layout": "grid",
+   "load": 637,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.11,
+   "sensorNoise": 1.19,
+   "platoon": 0.32,
+   "smart": {
+    "delay": 43.79166324435303,
+    "queue": 59.45810055865922,
+    "maxWait": 163.299999999995,
+    "thr": 4546,
+    "ev": [
+     33.20000000000755,
+     28.49999999997408
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 141.83076923077508,
+    "queue": 196.12290502793297,
+    "maxWait": 385.40000000001913,
+    "thr": 4120,
+    "ev": [
+     48.800000000011096,
+     86.79999999992106
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 67.82106764466127,
+    "queue": 91.94972067039106,
+    "maxWait": 220.19999999999177,
+    "thr": 4396,
+    "ev": [
+     76.00000000001728,
+     75.89999999993097
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.6,
+    7,
+    15.1,
+    15.7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6912400356998775,
+   "gainVsTuned": 0.35430589984526406,
+   "conflicts": 0
+  },
+  {
+   "seed": 5075,
+   "layout": "tee",
+   "load": 692,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.07,
+   "sensorNoise": 1.7,
+   "platoon": 0.02,
+   "smart": {
+    "delay": 24.2754524886878,
+    "queue": 11.910614525139664,
+    "maxWait": 164.49999999999494,
+    "thr": 1706,
+    "ev": [
+     32.80000000000746,
+     29.49999999997317
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 82.01302895323056,
+    "queue": 40.944134078212294,
+    "maxWait": 167.79999999999475,
+    "thr": 1622,
+    "ev": [
+     140.3000000000319
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 122.39600886918905,
+    "queue": 61.3463687150838,
+    "maxWait": 193.69999999999328,
+    "thr": 1556,
+    "ev": [
+     312.50000000007105
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    20.2,
+    24.4,
+    12.4
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7040049270399302,
+   "gainVsTuned": 0.8016646726231716,
+   "conflicts": 0
+  },
+  {
+   "seed": 5076,
+   "layout": "corridor",
+   "load": 717,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.19,
+   "sensorNoise": 1.63,
+   "platoon": 0.28,
+   "smart": {
+    "delay": 28.409890656063368,
+    "queue": 31.949720670391063,
+    "maxWait": 157.69999999999533,
+    "thr": 3866,
+    "ev": [
+     28.600000000006503,
+     26.19999999997617
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 66.49302098584607,
+    "queue": 75.49162011173185,
+    "maxWait": 192.79999999999333,
+    "thr": 3840,
+    "ev": [
+     46.40000000001055,
+     65.59999999994034
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 38.5330211927057,
+    "queue": 43.06145251396648,
+    "maxWait": 74.60000000000004,
+    "thr": 3890,
+    "ev": [
+     101.40000000002306,
+     39.19999999996435
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.6,
+    7.5,
+    23.6,
+    11.3
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5727387591231448,
+   "gainVsTuned": 0.2627131282028474,
+   "conflicts": 0
+  },
+  {
+   "seed": 5077,
+   "layout": "cross",
+   "load": 358,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.05,
+   "sensorNoise": 0.63,
+   "platoon": 0.55,
+   "smart": {
+    "delay": 13.638703703703802,
+    "queue": 4.217877094972067,
+    "maxWait": 91.89999999999905,
+    "thr": 1064,
+    "ev": [
+     18.20000000000408,
+     23.29999999997881
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 30.693772893773005,
+    "queue": 9.28491620111732,
+    "maxWait": 102.39999999999846,
+    "thr": 1064,
+    "ev": [
+     44.70000000001011,
+     36.199999999967076
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 16.42713754646852,
+    "queue": 4.798882681564246,
+    "maxWait": 44.80000000000037,
+    "thr": 1054,
+    "ev": [
+     30.400000000006855,
+     28.099999999974443
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    7,
+    9.1,
+    7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5556524200884163,
+   "gainVsTuned": 0.16974557100267107,
+   "conflicts": 0
+  },
+  {
+   "seed": 5078,
+   "layout": "corridor",
+   "load": 481,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.08,
+   "sensorNoise": 0.55,
+   "platoon": 0.54,
+   "smart": {
+    "delay": 20.088169798190584,
+    "queue": 16.039106145251395,
+    "maxWait": 105.99999999999825,
+    "thr": 2758,
+    "ev": [
+     16.700000000003797,
+     22.399999999979627
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 44.78615702479296,
+    "queue": 36.00558659217877,
+    "maxWait": 100.89999999999854,
+    "thr": 2742,
+    "ev": [
+     28.000000000006366,
+     31.299999999971533
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 27.251043115438083,
+    "queue": 21.51396648044693,
+    "maxWait": 49.80000000000044,
+    "thr": 2750,
+    "ev": [
+     31.900000000007253,
+     31.299999999971533
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    8.6,
+    7,
+    12.3,
+    7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5514647575796676,
+   "gainVsTuned": 0.2628476747442242,
+   "conflicts": 0
+  },
+  {
+   "seed": 5079,
+   "layout": "cross",
+   "load": 856,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.08,
+   "sensorNoise": 1.31,
+   "platoon": 0.46,
+   "smart": {
+    "delay": 40.222361809044806,
+    "queue": 35.91620111731844,
+    "maxWait": 225.39999999999148,
+    "thr": 3104,
+    "ev": [
+     22.800000000005184,
+     26.4999999999759
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 137.2974597273929,
+    "queue": 123.11173184357541,
+    "maxWait": 286.59999999999667,
+    "thr": 2828,
+    "ev": [
+     16.700000000003797,
+     454.9999999995862
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 70.25677701436601,
+    "queue": 62.40782122905028,
+    "maxWait": 113.79999999999781,
+    "thr": 3032,
+    "ev": [
+     30.800000000006946,
+     67.69999999993843
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    23.8,
+    12,
+    39,
+    30.4
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.707042199550471,
+   "gainVsTuned": 0.42749491909057835,
+   "conflicts": 0
+  },
+  {
+   "seed": 5080,
+   "layout": "cross",
+   "load": 663,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.1,
+   "sensorNoise": 0.79,
+   "platoon": 0.27,
+   "smart": {
+    "delay": 23.23807266982615,
+    "queue": 16.24581005586592,
+    "maxWait": 169.39999999999466,
+    "thr": 2454,
+    "ev": [
+     16.700000000003797,
+     20.699999999981173
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 98.13431677019229,
+    "queue": 70.19553072625699,
+    "maxWait": 478.80000000004037,
+    "thr": 2304,
+    "ev": [
+     22.200000000005048,
+     34.49999999996862
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 45.084140624999755,
+    "queue": 32.055865921787706,
+    "maxWait": 99.7999999999986,
+    "thr": 2462,
+    "ev": [
+     33.60000000000764,
+     50.59999999995398
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    21.5,
+    20.5,
+    30.1,
+    27.9
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7632013608018049,
+   "gainVsTuned": 0.4845621465180967,
+   "conflicts": 0
+  },
+  {
+   "seed": 5081,
+   "layout": "tee",
+   "load": 373,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.17,
+   "sensorNoise": 0.15,
+   "platoon": 0.09,
+   "smart": {
+    "delay": 7.206679764243591,
+    "queue": 2.1564245810055866,
+    "maxWait": 79.79999999999974,
+    "thr": 1004,
+    "ev": [
+     18.200000000004138,
+     19.399999999982356
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 19.457475728155526,
+    "queue": 5.5195530726256985,
+    "maxWait": 79.79999999999974,
+    "thr": 1002,
+    "ev": [
+     29.500000000006708,
+     32.29999999997062
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 13.38808593750002,
+    "queue": 3.7541899441340782,
+    "maxWait": 98.69999999999867,
+    "thr": 1010,
+    "ev": [
+     28.700000000006526,
+     32.69999999997026
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    11.3,
+    7
+   ],
+   "tunedCycleMul": 0.8,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6296189770487381,
+   "gainVsTuned": 0.4617094782714468,
+   "conflicts": 0
+  },
+  {
+   "seed": 5082,
+   "layout": "tee",
+   "load": 798,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.18,
+   "sensorNoise": 1.46,
+   "platoon": 0.18,
+   "smart": {
+    "delay": 15.906551410373089,
+    "queue": 9.798882681564246,
+    "maxWait": 144.49999999999608,
+    "thr": 2136,
+    "ev": [
+     19.800000000004502,
+     21.09999999998081
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 48.07096483318258,
+    "queue": 29.69832402234637,
+    "maxWait": 132.79999999999674,
+    "thr": 2076,
+    "ev": [
+     20.000000000004547,
+     23.999999999978172
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 68.37468354430847,
+    "queue": 41.89385474860335,
+    "maxWait": 403.90000000002334,
+    "thr": 2018,
+    "ev": [
+     25.90000000000589,
+     52.89999999995189
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    10.1,
+    35.8,
+    19.7
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6691027220782333,
+   "gainVsTuned": 0.767361973967086,
+   "conflicts": 0
+  },
+  {
+   "seed": 5083,
+   "layout": "tee",
+   "load": 735,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.16,
+   "sensorNoise": 0.11,
+   "platoon": 0.17,
+   "smart": {
+    "delay": 155.23547077923035,
+    "queue": 106.5195530726257,
+    "maxWait": 179.1999999999941,
+    "thr": 2158,
+    "ev": [
+     111.10000000002526,
+     21.599999999980355
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 199.37816558443697,
+    "queue": 136.5754189944134,
+    "maxWait": 312.90000000000265,
+    "thr": 2022,
+    "ev": [
+     310.9000000000707,
+     23.799999999978354
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 187.88048582997342,
+    "queue": 129.04469273743015,
+    "maxWait": 179.3999999999941,
+    "thr": 2076,
+    "ev": [
+     536.0000000000343,
+     30.799999999971988
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    21.3,
+    26.9,
+    21.5
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.22140185047751437,
+   "gainVsTuned": 0.1737541549700159,
+   "conflicts": 0
+  },
+  {
+   "seed": 5084,
+   "layout": "cross",
+   "load": 653,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.19,
+   "sensorNoise": 0.39,
+   "platoon": 0.56,
+   "smart": {
+    "delay": 55.614157591286975,
+    "queue": 48.09497206703911,
+    "maxWait": 144.1999999999961,
+    "thr": 2892,
+    "ev": [
+     16.700000000003797,
+     27.999999999974534
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 157.16536030342465,
+    "queue": 137.9608938547486,
+    "maxWait": 482.20000000004114,
+    "thr": 2574,
+    "ev": [
+     39.80000000000905
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 74.95916296765905,
+    "queue": 65.55865921787709,
+    "maxWait": 118.59999999999754,
+    "thr": 2866,
+    "ev": [
+     49.100000000011164,
+     35.199999999967986
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    24.3,
+    24.3,
+    38.5,
+    34.1
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6461423975110173,
+   "gainVsTuned": 0.25807392466106427,
+   "conflicts": 0
+  },
+  {
+   "seed": 5085,
+   "layout": "cross",
+   "load": 938,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.2,
+   "sensorNoise": 1.59,
+   "platoon": 0.5,
+   "smart": {
+    "delay": 58.675535714285154,
+    "queue": 54.614525139664806,
+    "maxWait": 350.1000000000111,
+    "thr": 3160,
+    "ev": [
+     19.200000000004366,
+     30.199999999972533
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 146.6848093841742,
+    "queue": 138.89944134078212,
+    "maxWait": 384.900000000019,
+    "thr": 2872,
+    "ev": [
+     52.30000000001189
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 101.91833626244726,
+    "queue": 97.2122905027933,
+    "maxWait": 240.29999999999063,
+    "thr": 3046,
+    "ev": [
+     133.60000000003038,
+     97.09999999991169
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    52.6,
+    17,
+    57.4,
+    40.6
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5999890107188178,
+   "gainVsTuned": 0.42428872108752536,
+   "conflicts": 0
+  },
+  {
+   "seed": 5086,
+   "layout": "cross",
+   "load": 1108,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.12,
+   "sensorNoise": 0.7,
+   "platoon": 0.01,
+   "smart": {
+    "delay": 73.7612368856984,
+    "queue": 73.87150837988827,
+    "maxWait": 297.49999999999915,
+    "thr": 3334,
+    "ev": [
+     24.10000000000548,
+     23.699999999978445
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 146.71284703321868,
+    "queue": 149.59217877094972,
+    "maxWait": 387.5000000000196,
+    "thr": 3096,
+    "ev": [
+     23.40000000000532,
+     31.199999999971624
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 103.33843630398962,
+    "queue": 105.00558659217877,
+    "maxWait": 280.1999999999952,
+    "thr": 3268,
+    "ev": [
+     49.5000000000112,
+     37.5999999999658
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    38.4,
+    30.1,
+    54.3,
+    39.2
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.49724077763280405,
+   "gainVsTuned": 0.28621682769888523,
+   "conflicts": 0
+  },
+  {
+   "seed": 5087,
+   "layout": "cross",
+   "load": 685,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.09,
+   "sensorNoise": 1.4,
+   "platoon": 0.12,
+   "smart": {
+    "delay": 22.94605504587142,
+    "queue": 13.977653631284916,
+    "maxWait": 212.6999999999922,
+    "thr": 2150,
+    "ev": [
+     25.700000000005787,
+     26.899999999975535
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 63.27018018018168,
+    "queue": 39.07821229050279,
+    "maxWait": 383.5000000000187,
+    "thr": 2058,
+    "ev": [
+     28.900000000006514,
+     63.799999999941974
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 27.28700823421775,
+    "queue": 16.553072625698324,
+    "maxWait": 116.89999999999763,
+    "thr": 2132,
+    "ev": [
+     18.20000000000408,
+     26.699999999975716
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    15.4,
+    7,
+    21.1,
+    15.9
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6373322317002207,
+   "gainVsTuned": 0.15908498106812596,
+   "conflicts": 0
+  },
+  {
+   "seed": 5088,
+   "layout": "corridor",
+   "load": 855,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.04,
+   "sensorNoise": 1.65,
+   "platoon": 0.25,
+   "smart": {
+    "delay": 34.25722280517662,
+    "queue": 54.245810055865924,
+    "maxWait": 236.79999999999083,
+    "thr": 5550,
+    "ev": [
+     18.200000000004138,
+     19.09999999998263
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 96.33570202540645,
+    "queue": 155.68715083798884,
+    "maxWait": 479.10000000004044,
+    "thr": 5306,
+    "ev": [
+     30.900000000007026,
+     391.59999999964384
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 66.71276374956697,
+    "queue": 106.94972067039106,
+    "maxWait": 227.99999999999133,
+    "thr": 5454,
+    "ev": [
+     45.3000000000103,
+     49.899999999954616
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    27.4,
+    15.8,
+    25.2,
+    17.3
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6443974343370433,
+   "gainVsTuned": 0.4864967229693137,
+   "conflicts": 0
+  },
+  {
+   "seed": 5089,
+   "layout": "cross",
+   "load": 829,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.08,
+   "sensorNoise": 0.73,
+   "platoon": 0.45,
+   "smart": {
+    "delay": 78.11603498542287,
+    "queue": 74.54189944134079,
+    "maxWait": 298.29999999999933,
+    "thr": 3222,
+    "ev": [
+     18.800000000004275,
+     81.59999999992579
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 133.84338319908852,
+    "queue": 129.29608938547486,
+    "maxWait": 382.2000000000184,
+    "thr": 3032,
+    "ev": [
+     26.100000000005934
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 109.15947338294269,
+    "queue": 105.89385474860335,
+    "maxWait": 206.89999999999253,
+    "thr": 3158,
+    "ev": [
+     28.90000000000657,
+     323.19999999970605
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    38.1,
+    20.5,
+    36.7,
+    24.2
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.4163623698212461,
+   "gainVsTuned": 0.28438611359562205,
+   "conflicts": 0
+  },
+  {
+   "seed": 5090,
+   "layout": "cross",
+   "load": 949,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.14,
+   "sensorNoise": 1.66,
+   "platoon": 0.08,
+   "smart": {
+    "delay": 109.45746876697575,
+    "queue": 111.86033519553072,
+    "maxWait": 416.5000000000262,
+    "thr": 3200,
+    "ev": [
+     26.30000000000598,
+     24.899999999977354
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 176.99731903486384,
+    "queue": 183.3631284916201,
+    "maxWait": 482.20000000004114,
+    "thr": 2932,
+    "ev": [
+     56.50000000001285,
+     31.899999999970987
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 140.49161772557423,
+    "queue": 145.9385474860335,
+    "maxWait": 321.0000000000045,
+    "thr": 3094,
+    "ev": [
+     29.500000000006708,
+     37.99999999996544
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    71.2,
+    35.1,
+    38.3,
+    35.3
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.3815868547397857,
+   "gainVsTuned": 0.2208968012541378,
+   "conflicts": 0
+  },
+  {
+   "seed": 5091,
+   "layout": "corridor",
+   "load": 914,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.16,
+   "sensorNoise": 0.15,
+   "platoon": 0.32,
+   "smart": {
+    "delay": 61.13588621444141,
+    "queue": 109.68715083798882,
+    "maxWait": 205.09999999999263,
+    "thr": 6006,
+    "ev": [
+     53.10000000001207,
+     25.899999999976444
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 127.90685521058025,
+    "queue": 231.0391061452514,
+    "maxWait": 1247.0999999999613,
+    "thr": 5678,
+    "ev": [
+     134.09999999997444,
+     29.999999999972715
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 92.84622003687677,
+    "queue": 167.75977653631284,
+    "maxWait": 293.59999999999826,
+    "thr": 5970,
+    "ev": [
+     147.69999999996207,
+     89.4999999999186
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    25.5,
+    16.5,
+    36.8,
+    21.6
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5220280718043613,
+   "gainVsTuned": 0.3415360777190565,
+   "conflicts": 0
+  },
+  {
+   "seed": 5092,
+   "layout": "corridor",
+   "load": 437,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.16,
+   "sensorNoise": 1.38,
+   "platoon": 0.35,
+   "smart": {
+    "delay": 26.9634029850745,
+    "queue": 25.256983240223462,
+    "maxWait": 142.4999999999962,
+    "thr": 3246,
+    "ev": [
+     18.200000000004138,
+     55.299999999949705
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 60.98457916421408,
+    "queue": 57.374301675977655,
+    "maxWait": 196.8999999999931,
+    "thr": 3162,
+    "ev": [
+     18.200000000004138,
+     138.59999999987394
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 29.389928486293105,
+    "queue": 27.16759776536313,
+    "maxWait": 104.69999999999833,
+    "thr": 3230,
+    "ev": [
+     29.20000000000664,
+     96.49999999991223
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    8.4,
+    7,
+    10.7,
+    7.9
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5578652283150181,
+   "gainVsTuned": 0.08256316453271706,
+   "conflicts": 0
+  },
+  {
+   "seed": 5093,
+   "layout": "tee",
+   "load": 836,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.16,
+   "sensorNoise": 0.51,
+   "platoon": 0.21,
+   "smart": {
+    "delay": 44.982825278810054,
+    "queue": 33.60335195530726,
+    "maxWait": 147.5999999999959,
+    "thr": 2478,
+    "ev": [
+     26.400000000006003,
+     24.09999999997808
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 104.664083457526,
+    "queue": 77.8659217877095,
+    "maxWait": 159.59999999999522,
+    "thr": 2200,
+    "ev": [
+     56.70000000001289,
+     31.69999999997117
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 126.17962962964148,
+    "queue": 94.54748603351955,
+    "maxWait": 342.6000000000094,
+    "thr": 2248,
+    "ev": [
+     379.30000000008624,
+     26.699999999975716
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    16.7,
+    44.1,
+    13.6
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.570217176773304,
+   "gainVsTuned": 0.6435016855665036,
+   "conflicts": 0
+  },
+  {
+   "seed": 5094,
+   "layout": "corridor",
+   "load": 905,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.06,
+   "sensorNoise": 1.14,
+   "platoon": 0.48,
+   "smart": {
+    "delay": 37.35381988903106,
+    "queue": 48.6927374301676,
+    "maxWait": 224.69999999999152,
+    "thr": 4572,
+    "ev": [
+     18.800000000004275,
+     20.09999999998172
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 116.49824780976739,
+    "queue": 155.11173184357543,
+    "maxWait": 484.80000000004173,
+    "thr": 4332,
+    "ev": [
+     53.80000000001223,
+     166.8999999998482
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 62.01077894736808,
+    "queue": 81.6145251396648,
+    "maxWait": 132.59999999999675,
+    "thr": 4530,
+    "ev": [
+     51.000000000011596,
+     40.99999999996271
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    19.7,
+    9.6,
+    36.1,
+    28.4
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6793615303980627,
+   "gainVsTuned": 0.397623759560652,
+   "conflicts": 0
+  },
+  {
+   "seed": 5095,
+   "layout": "cross",
+   "load": 968,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.13,
+   "sensorNoise": 1.77,
+   "platoon": 0.53,
+   "smart": {
+    "delay": 69.78580570098806,
+    "queue": 66.62011173184358,
+    "maxWait": 298.5999999999994,
+    "thr": 3124,
+    "ev": [
+     25.400000000005775,
+     27.099999999975353
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 154.4764400921794,
+    "queue": 148.85474860335196,
+    "maxWait": 480.3000000000407,
+    "thr": 2886,
+    "ev": [
+     41.30000000000939,
+     28.699999999973898
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 87.90167436489517,
+    "queue": 84.42458100558659,
+    "maxWait": 190.29999999999347,
+    "thr": 3118,
+    "ev": [
+     28.400000000006457,
+     28.099999999974443
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    34.5,
+    28.4,
+    47.8,
+    28.8
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5482430481998071,
+   "gainVsTuned": 0.20609241854375815,
+   "conflicts": 0
+  },
+  {
+   "seed": 5096,
+   "layout": "cross",
+   "load": 360,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.1,
+   "sensorNoise": 1.13,
+   "platoon": 0.38,
+   "smart": {
+    "delay": 15.426470588235388,
+    "queue": 5.581005586592179,
+    "maxWait": 100.39999999999857,
+    "thr": 1268,
+    "ev": [
+     17.800000000004047,
+     19.199999999982538
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 31.669218989280328,
+    "queue": 11.513966480446927,
+    "maxWait": 102.79999999999843,
+    "thr": 1260,
+    "ev": [
+     29.20000000000664,
+     38.79999999996471
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 18.315123456790243,
+    "queue": 6.720670391061453,
+    "maxWait": 87.89999999999928,
+    "thr": 1268,
+    "ev": [
+     27.00000000000614,
+     48.5999999999558
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    7,
+    10.3,
+    7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5128875583115241,
+   "gainVsTuned": 0.15771954119609832,
+   "conflicts": 0
+  },
+  {
+   "seed": 5097,
+   "layout": "corridor",
+   "load": 475,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.12,
+   "sensorNoise": 1.57,
+   "platoon": 0.57,
+   "smart": {
+    "delay": 28.6521589793913,
+    "queue": 32.79329608938548,
+    "maxWait": 145.59999999999602,
+    "thr": 3942,
+    "ev": [
+     18.200000000004138,
+     22.19999999997981
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 63.02269879518008,
+    "queue": 72.43575418994413,
+    "maxWait": 193.09999999999332,
+    "thr": 3888,
+    "ev": [
+     38.80000000000882,
+     18.199999999983447
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 39.21690347868677,
+    "queue": 44.15642458100559,
+    "maxWait": 131.09999999999684,
+    "thr": 3904,
+    "ev": [
+     39.300000000008936,
+     32.39999999997053
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    12,
+    8.6,
+    11.2,
+    7.9
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5453676290107939,
+   "gainVsTuned": 0.26939262313346835,
+   "conflicts": 0
+  },
+  {
+   "seed": 5098,
+   "layout": "cross",
+   "load": 792,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.18,
+   "sensorNoise": 0.08,
+   "platoon": 0.26,
+   "smart": {
+    "delay": 38.40730375426575,
+    "queue": 31.044692737430168,
+    "maxWait": 168.99999999999469,
+    "thr": 2854,
+    "ev": [
+     18.500000000004206,
+     23.29999999997881
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 95.3692775151976,
+    "queue": 78.46927374301676,
+    "maxWait": 384.60000000001895,
+    "thr": 2662,
+    "ev": [
+     18.200000000004138,
+     18.199999999983447
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 55.43403675969969,
+    "queue": 45.76536312849162,
+    "maxWait": 171.59999999999454,
+    "thr": 2788,
+    "ev": [
+     26.400000000006003,
+     22.99999999997908
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    22.2,
+    15.8,
+    25.2,
+    14.6
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5972780254296742,
+   "gainVsTuned": 0.30715304171772506,
+   "conflicts": 0
+  },
+  {
+   "seed": 5099,
+   "layout": "cross",
+   "load": 547,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.14,
+   "sensorNoise": 0.37,
+   "platoon": 0.27,
+   "smart": {
+    "delay": 19.849236298292933,
+    "queue": 12.296089385474861,
+    "maxWait": 134.39999999999665,
+    "thr": 2186,
+    "ev": [
+     18.30000000000416,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 65.21017699115158,
+    "queue": 40.85474860335196,
+    "maxWait": 386.9000000000195,
+    "thr": 2092,
+    "ev": [
+     37.30000000000848,
+     29.199999999973443
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 28.046112600536187,
+    "queue": 17.28491620111732,
+    "maxWait": 80.29999999999971,
+    "thr": 2166,
+    "ev": [
+     37.30000000000848,
+     29.899999999972806
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    10.6,
+    9.1,
+    18.3,
+    11
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6956113721177863,
+   "gainVsTuned": 0.29226425847290316,
+   "conflicts": 0
+  },
+  {
+   "seed": 5100,
+   "layout": "tee",
+   "load": 917,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.04,
+   "sensorNoise": 1.84,
+   "platoon": 0.3,
+   "smart": {
+    "delay": 31.146548507462448,
+    "queue": 18.81564245810056,
+    "maxWait": 150.8999999999957,
+    "thr": 2052,
+    "ev": [
+     23.500000000005343,
+     24.09999999997808
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 43.16289424860789,
+    "queue": 25.877094972067038,
+    "maxWait": 144.39999999999608,
+    "thr": 2014,
+    "ev": [
+     28.50000000000648,
+     43.39999999996053
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 108.5661157024893,
+    "queue": 65.71508379888269,
+    "maxWait": 285.69999999999646,
+    "thr": 1888,
+    "ev": [
+     28.90000000000657,
+     22.0999999999799
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    14.2,
+    30.2,
+    15.3
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.27839527330892555,
+   "gainVsTuned": 0.7131098565521554,
+   "conflicts": 0
+  },
+  {
+   "seed": 5101,
+   "layout": "corridor",
+   "load": 862,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.09,
+   "sensorNoise": 0.85,
+   "platoon": 0.41,
+   "smart": {
+    "delay": 55.04005954349929,
+    "queue": 92.55865921787709,
+    "maxWait": 195.89999999999316,
+    "thr": 5790,
+    "ev": [
+     21.799999999980173,
+     55.199999999949796
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 131.00111256545125,
+    "queue": 222.2122905027933,
+    "maxWait": 832.4000000001207,
+    "thr": 5290,
+    "ev": [
+     32.69999999997026
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 97.29847005208268,
+    "queue": 165.76536312849163,
+    "maxWait": 136.39999999999654,
+    "thr": 5648,
+    "ev": [
+     32.79999999997017,
+     79.99999999992724
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    28.7,
+    16.5,
+    40.6,
+    20.7
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5798504419876589,
+   "gainVsTuned": 0.43431731748672897,
+   "conflicts": 0
+  },
+  {
+   "seed": 5102,
+   "layout": "corridor",
+   "load": 388,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.11,
+   "sensorNoise": 0.92,
+   "platoon": 0.39,
+   "smart": {
+    "delay": 25.514819850441864,
+    "queue": 21.11173184357542,
+    "maxWait": 123.49999999999726,
+    "thr": 2828,
+    "ev": [
+     34.900000000007935,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 65.80447860962497,
+    "queue": 54.597765363128495,
+    "maxWait": 150.19999999999575,
+    "thr": 2760,
+    "ev": [
+     67.7000000000154,
+     19.8999999999819
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 28.058491847826065,
+    "queue": 22.56983240223464,
+    "maxWait": 83.69999999999952,
+    "thr": 2820,
+    "ev": [
+     74.40000000001692,
+     28.199999999974352
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7.7,
+    7.4,
+    9.5,
+    7.4
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.612263171298649,
+   "gainVsTuned": 0.0906560484854172,
+   "conflicts": 0
+  },
+  {
+   "seed": 5103,
+   "layout": "tee",
+   "load": 545,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.15,
+   "sensorNoise": 1.66,
+   "platoon": 0.33,
+   "smart": {
+    "delay": 12.542579750346793,
+    "queue": 5.240223463687151,
+    "maxWait": 134.69999999999663,
+    "thr": 1408,
+    "ev": [
+     18.199999999983447,
+     19.09999999998263
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 22.483653846154002,
+    "queue": 9.100558659217876,
+    "maxWait": 127.19999999999705,
+    "thr": 1392,
+    "ev": [
+     28.899999999973716,
+     28.999999999973625
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 72.32220708447029,
+    "queue": 29.424581005586592,
+    "maxWait": 207.99999999999247,
+    "thr": 1354,
+    "ev": [
+     28.899999999973716,
+     28.899999999973716
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    16.8,
+    24.4,
+    15.7
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.44214673308127383,
+   "gainVsTuned": 0.826573603655411,
+   "conflicts": 0
+  },
+  {
+   "seed": 5104,
+   "layout": "cross",
+   "load": 761,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.08,
+   "sensorNoise": 1.38,
+   "platoon": 0.33,
+   "smart": {
+    "delay": 30.025660639777225,
+    "queue": 24.145251396648046,
+    "maxWait": 140.89999999999628,
+    "thr": 2764,
+    "ev": [
+     20.900000000004752,
+     25.599999999976717
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 91.49787234043004,
+    "queue": 74.08379888268156,
+    "maxWait": 422.3000000000275,
+    "thr": 2570,
+    "ev": [
+     40.20000000000914
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 56.27259615384552,
+    "queue": 45.3463687150838,
+    "maxWait": 181.99999999999395,
+    "thr": 2694,
+    "ev": [
+     48.60000000001105,
+     27.999999999974534
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    29.4,
+    20.3,
+    26.4,
+    18.8
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6718430727212678,
+   "gainVsTuned": 0.4664248196815183,
+   "conflicts": 0
+  },
+  {
+   "seed": 5105,
+   "layout": "cross",
+   "load": 424,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.14,
+   "sensorNoise": 1.35,
+   "platoon": 0.28,
+   "smart": {
+    "delay": 20.73675310033818,
+    "queue": 10.385474860335195,
+    "maxWait": 199.79999999999293,
+    "thr": 1742,
+    "ev": [
+     19.600000000004457,
+     20.299999999981537
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 35.07328918322269,
+    "queue": 17.58100558659218,
+    "maxWait": 135.79999999999657,
+    "thr": 1762,
+    "ev": [
+     31.600000000007185,
+     20.799999999981083
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 20.482550335570533,
+    "queue": 10.039106145251397,
+    "maxWait": 109.09999999999808,
+    "thr": 1766,
+    "ev": [
+     25.60000000000582,
+     28.999999999973625
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    9.6,
+    7,
+    10.5,
+    7.7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.408759384042669,
+   "gainVsTuned": -0.012410698892617589,
+   "conflicts": 0
+  },
+  {
+   "seed": 5106,
+   "layout": "corridor",
+   "load": 809,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.05,
+   "sensorNoise": 0.79,
+   "platoon": 0.04,
+   "smart": {
+    "delay": 27.409280089988492,
+    "queue": 27.480446927374302,
+    "maxWait": 152.9999999999956,
+    "thr": 3434,
+    "ev": [
+     20.900000000004752,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 103.15253583241879,
+    "queue": 103.94413407821229,
+    "maxWait": 382.40000000001845,
+    "thr": 3250,
+    "ev": [
+     18.200000000004138,
+     18.199999999983447
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 45.709106145251326,
+    "queue": 45.24022346368715,
+    "maxWait": 107.19999999999818,
+    "thr": 3426,
+    "ev": [
+     60.60000000001378,
+     51.39999999995325
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    14.7,
+    7,
+    41.6,
+    29.5
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.734283991481145,
+   "gainVsTuned": 0.40035405630359244,
+   "conflicts": 0
+  },
+  {
+   "seed": 5107,
+   "layout": "tee",
+   "load": 639,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.05,
+   "sensorNoise": 1.1,
+   "platoon": 0.31,
+   "smart": {
+    "delay": 8.543568945538873,
+    "queue": 4.044692737430168,
+    "maxWait": 94.89999999999888,
+    "thr": 1684,
+    "ev": [
+     24.2999999999779,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 20.380092059839054,
+    "queue": 9.8268156424581,
+    "maxWait": 74.30000000000005,
+    "thr": 1672,
+    "ev": [
+     35.99999999996726,
+     18.199999999983447
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 34.308361970217135,
+    "queue": 16.407821229050278,
+    "maxWait": 259.4999999999905,
+    "thr": 1642,
+    "ev": [
+     24.39999999997781,
+     35.199999999967986
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    10.9,
+    7
+   ],
+   "tunedCycleMul": 0.8,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5807885008343607,
+   "gainVsTuned": 0.750977066379459,
+   "conflicts": 0
+  },
+  {
+   "seed": 5108,
+   "layout": "grid",
+   "load": 867,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.1,
+   "sensorNoise": 0.64,
+   "platoon": 0.06,
+   "smart": {
+    "delay": 87.10994699095616,
+    "queue": 155.54748603351956,
+    "maxWait": 299.69999999999965,
+    "thr": 6004,
+    "ev": [
+     68.29999999997744,
+     38.59999999996489
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 190.9682919349984,
+    "queue": 345.75418994413405,
+    "maxWait": 1271.9999999999386,
+    "thr": 5234,
+    "ev": [
+     86.99999999996044,
+     74.89999999993188
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 120.92716692189815,
+    "queue": 219.22346368715083,
+    "maxWait": 382.90000000001857,
+    "thr": 5860,
+    "ev": [
+     155.29999999989832,
+     81.59999999992579
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    25.2,
+    20.5,
+    35.8,
+    20.7
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5438512534813551,
+   "gainVsTuned": 0.2796494848240605,
+   "conflicts": 0
+  },
+  {
+   "seed": 5109,
+   "layout": "cross",
+   "load": 980,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.2,
+   "sensorNoise": 0.62,
+   "platoon": 0.19,
+   "smart": {
+    "delay": 84.52574819401455,
+    "queue": 90.81564245810056,
+    "maxWait": 208.79999999999242,
+    "thr": 3494,
+    "ev": [
+     26.699999999975716,
+     92.7999999999156
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 120.9470137825478,
+    "queue": 131.59217877094972,
+    "maxWait": 481.40000000004096,
+    "thr": 3384,
+    "ev": [
+     28.099999999974443,
+     138.69999999987385
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 116.18458038422548,
+    "queue": 127.63128491620111,
+    "maxWait": 274.19999999999385,
+    "thr": 3474,
+    "ev": [
+     108.59999999990123,
+     86.49999999992133
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    40,
+    33.8,
+    47.5,
+    20.5
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.3011340623425024,
+   "gainVsTuned": 0.27248738245225257,
+   "conflicts": 0
+  },
+  {
+   "seed": 5110,
+   "layout": "tee",
+   "load": 902,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.11,
+   "sensorNoise": 0.37,
+   "platoon": 0.03,
+   "smart": {
+    "delay": 103.7345830145413,
+    "queue": 75.54189944134079,
+    "maxWait": 257.39999999999003,
+    "thr": 2356,
+    "ev": [
+     107.00000000002433,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 122.60637970792499,
+    "queue": 88.70949720670392,
+    "maxWait": 312.2000000000025,
+    "thr": 2294,
+    "ev": [
+     287.80000000006544,
+     23.799999999978354
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 156.23745232648423,
+    "queue": 113.58100558659218,
+    "maxWait": 187.9999999999936,
+    "thr": 2230,
+    "ev": [
+     18.99999999998272,
+     654.299999999786
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    21.5,
+    33.4,
+    18.8
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.15392181661623483,
+   "gainVsTuned": 0.33604534975538014,
+   "conflicts": 0
+  },
+  {
+   "seed": 5111,
+   "layout": "tee",
+   "load": 539,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.19,
+   "sensorNoise": 1.97,
+   "platoon": 0.59,
+   "smart": {
+    "delay": 15.138507462686691,
+    "queue": 5.592178770949721,
+    "maxWait": 102.69999999999844,
+    "thr": 1328,
+    "ev": [
+     18.200000000004138,
+     23.799999999978354
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 22.690936106983862,
+    "queue": 8.553072625698324,
+    "maxWait": 102.69999999999844,
+    "thr": 1306,
+    "ev": [
+     29.20000000000664,
+     28.699999999973898
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 64.24349112426157,
+    "queue": 24.06145251396648,
+    "maxWait": 258.6999999999903,
+    "thr": 1260,
+    "ev": [
+     24.300000000005525,
+     291.9999999997344
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.7,
+    28.7,
+    14.6
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.3328390071123011,
+   "gainVsTuned": 0.7643573349180952,
+   "conflicts": 0
+  },
+  {
+   "seed": 5112,
+   "layout": "cross",
+   "load": 668,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.2,
+   "sensorNoise": 1.04,
+   "platoon": 0.4,
+   "smart": {
+    "delay": 34.1197406340055,
+    "queue": 26.374301675977655,
+    "maxWait": 225.29999999999148,
+    "thr": 2644,
+    "ev": [
+     18.60000000000423,
+     19.299999999982447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 126.70550393138797,
+    "queue": 98.31843575418995,
+    "maxWait": 386.30000000001934,
+    "thr": 2370,
+    "ev": [
+     18.200000000004138,
+     16.69999999998481
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 74.00584415584296,
+    "queue": 56.88826815642458,
+    "maxWait": 189.7999999999935,
+    "thr": 2524,
+    "ev": [
+     45.60000000001037,
+     39.499999999964075
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    33.1,
+    33.5,
+    26,
+    21.2
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7307161916779747,
+   "gainVsTuned": 0.5389588346272292,
+   "conflicts": 0
+  },
+  {
+   "seed": 5113,
+   "layout": "tee",
+   "load": 495,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.14,
+   "sensorNoise": 0.39,
+   "platoon": 0,
+   "smart": {
+    "delay": 10.543623188405883,
+    "queue": 4.078212290502793,
+    "maxWait": 114.59999999999776,
+    "thr": 1342,
+    "ev": [
+     20.000000000004547,
+     18.299999999983356
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 20.784704184704324,
+    "queue": 8,
+    "maxWait": 81.59999999999964,
+    "thr": 1332,
+    "ev": [
+     27.80000000000632,
+     30.899999999971897
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 69.83616714697632,
+    "queue": 26.93854748603352,
+    "maxWait": 265.6999999999919,
+    "thr": 1266,
+    "ev": [
+     31.80000000000723,
+     53.99999999995089
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.4,
+    28.1,
+    15.5
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.49272199908598924,
+   "gainVsTuned": 0.8490234556227019,
+   "conflicts": 0
+  },
+  {
+   "seed": 5114,
+   "layout": "cross",
+   "load": 1095,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.09,
+   "sensorNoise": 0.42,
+   "platoon": 0.4,
+   "smart": {
+    "delay": 108.75357989568387,
+    "queue": 127.31843575418995,
+    "maxWait": 263.4999999999914,
+    "thr": 3510,
+    "ev": [
+     25.300000000005753,
+     28.099999999974443
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 199.50078959591676,
+    "queue": 238.53072625698323,
+    "maxWait": 482.8000000000413,
+    "thr": 3242,
+    "ev": [
+     35.00000000000796,
+     60.39999999994507
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 224.08821905200782,
+    "queue": 270.27932960893855,
+    "maxWait": 487.90000000004244,
+    "thr": 3224,
+    "ev": [
+     19.100000000004343,
+     28.39999999997417
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    77.1,
+    75.8,
+    79.5,
+    31.5
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.454871431256181,
+   "gainVsTuned": 0.5146840813151197,
+   "conflicts": 0
+  },
+  {
+   "seed": 5115,
+   "layout": "cross",
+   "load": 485,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.1,
+   "sensorNoise": 0.91,
+   "platoon": 0.17,
+   "smart": {
+    "delay": 19.68534385569331,
+    "queue": 9.486033519553073,
+    "maxWait": 153.89999999999554,
+    "thr": 1740,
+    "ev": [
+     18.700000000004252,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 46.347123893805076,
+    "queue": 23.29050279329609,
+    "maxWait": 280.6999999999953,
+    "thr": 1736,
+    "ev": [
+     43.40000000000987,
+     27.699999999974807
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 20.43723284589435,
+    "queue": 9.865921787709498,
+    "maxWait": 77.49999999999987,
+    "thr": 1738,
+    "ev": [
+     37.90000000000862,
+     35.69999999996753
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7.7,
+    7.6,
+    21.1,
+    11.8
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5752628814508913,
+   "gainVsTuned": 0.036790156273631025,
+   "conflicts": 0
+  },
+  {
+   "seed": 5116,
+   "layout": "grid",
+   "load": 537,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.11,
+   "sensorNoise": 0.01,
+   "platoon": 0.26,
+   "smart": {
+    "delay": 29.469330332020085,
+    "queue": 29.307262569832403,
+    "maxWait": 128.199999999997,
+    "thr": 3400,
+    "ev": [
+     17.000000000003865,
+     30.799999999971988
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 80.0170247933877,
+    "queue": 80.64804469273743,
+    "maxWait": 191.99999999999338,
+    "thr": 3334,
+    "ev": [
+     16.700000000003797,
+     92.29999999991605
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 44.191071428571334,
+    "queue": 43.69832402234637,
+    "maxWait": 76.9999999999999,
+    "thr": 3394,
+    "ev": [
+     29.000000000006594,
+     72.69999999993388
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    11.3,
+    7,
+    13,
+    9.2
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6317117462425907,
+   "gainVsTuned": 0.33313836077377934,
+   "conflicts": 0
+  },
+  {
+   "seed": 5117,
+   "layout": "corridor",
+   "load": 444,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.18,
+   "sensorNoise": 0.27,
+   "platoon": 0.02,
+   "smart": {
+    "delay": 20.222523285351347,
+    "queue": 13.30167597765363,
+    "maxWait": 121.39999999999738,
+    "thr": 2300,
+    "ev": [
+     24.90000000000566,
+     18.299999999983356
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 53.5627712854751,
+    "queue": 35.5195530726257,
+    "maxWait": 143.19999999999615,
+    "thr": 2284,
+    "ev": [
+     18.200000000004138,
+     54.99999999994998
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 25.91903143585393,
+    "queue": 16.77094972067039,
+    "maxWait": 50.70000000000045,
+    "thr": 2294,
+    "ev": [
+     46.40000000001055,
+     33.299999999969714
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    7,
+    13.4,
+    7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6224518858897207,
+   "gainVsTuned": 0.2197809036422007,
+   "conflicts": 0
+  },
+  {
+   "seed": 5118,
+   "layout": "cross",
+   "load": 964,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.09,
+   "sensorNoise": 1.7,
+   "platoon": 0.07,
+   "smart": {
+    "delay": 111.82343268242757,
+    "queue": 120.93854748603351,
+    "maxWait": 324.70000000000533,
+    "thr": 3306,
+    "ev": [
+     28.799999999973807
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 183.5476767676889,
+    "queue": 201.83798882681563,
+    "maxWait": 410.90000000002493,
+    "thr": 3068,
+    "ev": [
+     26.4999999999759
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 172.7350505050529,
+    "queue": 190.0391061452514,
+    "maxWait": 337.8000000000083,
+    "thr": 3154,
+    "ev": [
+     239.39999999978227,
+     139.59999999987303
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    36.6,
+    26.3,
+    56.5,
+    60.6
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.39076628671274705,
+   "gainVsTuned": 0.3526303297711053,
+   "conflicts": 0
+  },
+  {
+   "seed": 5119,
+   "layout": "cross",
+   "load": 726,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.05,
+   "sensorNoise": 0.85,
+   "platoon": 0.6,
+   "smart": {
+    "delay": 23.832558139534598,
+    "queue": 14.754189944134078,
+    "maxWait": 205.19999999999263,
+    "thr": 2196,
+    "ev": [
+     18.199999999983447,
+     23.699999999978445
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 83.11105263158383,
+    "queue": 52.614525139664806,
+    "maxWait": 381.00000000001813,
+    "thr": 2100,
+    "ev": [
+     22.499999999979536,
+     32.59999999997035
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 34.60327723649241,
+    "queue": 21.608938547486034,
+    "maxWait": 109.19999999999807,
+    "thr": 2190,
+    "ev": [
+     50.89999999995371,
+     20.799999999981083
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    18.6,
+    12.2,
+    27,
+    20
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7132444195457373,
+   "gainVsTuned": 0.3112629772997072,
+   "conflicts": 0
+  },
+  {
+   "seed": 5120,
+   "layout": "cross",
+   "load": 854,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.14,
+   "sensorNoise": 0.31,
+   "platoon": 0.31,
+   "smart": {
+    "delay": 28.51532738095222,
+    "queue": 21.318435754189945,
+    "maxWait": 138.6999999999964,
+    "thr": 2534,
+    "ev": [
+     26.900000000006116,
+     27.599999999974898
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 72.25579710145188,
+    "queue": 55.24022346368715,
+    "maxWait": 289.2999999999973,
+    "thr": 2474,
+    "ev": [
+     43.300000000009845,
+     49.099999999955344
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 34.964771048744375,
+    "queue": 26.268156424581004,
+    "maxWait": 84.0999999999995,
+    "thr": 2542,
+    "ev": [
+     26.400000000006003,
+     48.29999999995607
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    17.7,
+    15,
+    28.9,
+    19.9
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6053558534422527,
+   "gainVsTuned": 0.18445548116991783,
+   "conflicts": 0
+  },
+  {
+   "seed": 5121,
+   "layout": "cross",
+   "load": 542,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.09,
+   "sensorNoise": 1.85,
+   "platoon": 0.59,
+   "smart": {
+    "delay": 18.20064220183486,
+    "queue": 10.977653631284916,
+    "maxWait": 98.59999999999867,
+    "thr": 2114,
+    "ev": [
+     24.90000000000566,
+     23.399999999978718
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 44.842266187049766,
+    "queue": 27.575418994413408,
+    "maxWait": 196.49999999999312,
+    "thr": 2100,
+    "ev": [
+     51.80000000001178,
+     41.09999999996262
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 27.01094890510949,
+    "queue": 16.089385474860336,
+    "maxWait": 83.69999999999952,
+    "thr": 2106,
+    "ev": [
+     30.400000000006912,
+     25.29999999997699
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    23.7,
+    14.7,
+    24.8,
+    15.7
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.594118590574463,
+   "gainVsTuned": 0.3261753866635926,
+   "conflicts": 0
+  },
+  {
+   "seed": 5122,
+   "layout": "cross",
+   "load": 794,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.12,
+   "sensorNoise": 0.38,
+   "platoon": 0.14,
+   "smart": {
+    "delay": 24.54599860821141,
+    "queue": 19.51396648044693,
+    "maxWait": 168.39999999999472,
+    "thr": 2804,
+    "ev": [
+     16.700000000003797,
+     21.19999999998072
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 51.785831622177156,
+    "queue": 41.98882681564246,
+    "maxWait": 440.40000000003164,
+    "thr": 2774,
+    "ev": [
+     28.90000000000657,
+     19.699999999982083
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 34.8752077562324,
+    "queue": 27.966480446927374,
+    "maxWait": 152.49999999999562,
+    "thr": 2796,
+    "ev": [
+     35.600000000008095,
+     32.099999999970805
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    23.6,
+    7.7,
+    29.5,
+    14.2
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5260093767095237,
+   "gainVsTuned": 0.29617627571480487,
+   "conflicts": 0
+  },
+  {
+   "seed": 5123,
+   "layout": "cross",
+   "load": 619,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.11,
+   "sensorNoise": 0.35,
+   "platoon": 0.55,
+   "smart": {
+    "delay": 25.467930029154317,
+    "queue": 19.100558659217878,
+    "maxWait": 195.2999999999932,
+    "thr": 2676,
+    "ev": [
+     21.99999999997999,
+     23.899999999978263
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 65.40186113099816,
+    "queue": 50.73184357541899,
+    "maxWait": 383.70000000001875,
+    "thr": 2612,
+    "ev": [
+     81.19999999992615,
+     32.79999999997017
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 47.29350649350617,
+    "queue": 36.324022346368714,
+    "maxWait": 118.79999999999752,
+    "thr": 2686,
+    "ev": [
+     36.199999999967076,
+     30.49999999997226
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    31.1,
+    24.3,
+    32.6,
+    13.8
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6105931912527268,
+   "gainVsTuned": 0.46149203310498244,
+   "conflicts": 0
+  },
+  {
+   "seed": 5124,
+   "layout": "corridor",
+   "load": 879,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.13,
+   "sensorNoise": 1.87,
+   "platoon": 0,
+   "smart": {
+    "delay": 69.90584144645304,
+    "queue": 139.75418994413408,
+    "maxWait": 256.09999999998973,
+    "thr": 6540,
+    "ev": [
+     18.60000000000423,
+     41.9999999999618
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 126.41780708986552,
+    "queue": 255.24022346368716,
+    "maxWait": 633.6000000000755,
+    "thr": 6156,
+    "ev": [
+     63.400000000014415,
+     119.3999999998914
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 96.59495033112549,
+    "queue": 194.13966480446928,
+    "maxWait": 264.3999999999916,
+    "thr": 6350,
+    "ev": [
+     44.60000000001014,
+     175.19999999984066
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    25.1,
+    13.2,
+    34.8,
+    17.9
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.44702535935653676,
+   "gainVsTuned": 0.2762992143293489,
+   "conflicts": 0
+  },
+  {
+   "seed": 5125,
+   "layout": "corridor",
+   "load": 359,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.15,
+   "sensorNoise": 0.52,
+   "platoon": 0.07,
+   "smart": {
+    "delay": 25.147075812274256,
+    "queue": 19.41340782122905,
+    "maxWait": 140.89999999999628,
+    "thr": 2674,
+    "ev": [
+     18.200000000004138,
+     24.899999999977354
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 57.75169971671339,
+    "queue": 45.26815642458101,
+    "maxWait": 194.49999999999324,
+    "thr": 2678,
+    "ev": [
+     18.200000000004138,
+     39.599999999963984
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 28.583297644539655,
+    "queue": 22.07262569832402,
+    "maxWait": 64.00000000000064,
+    "thr": 2704,
+    "ev": [
+     28.90000000000657,
+     44.39999999995962
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7.7,
+    7,
+    9.8,
+    9.7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5645656156333583,
+   "gainVsTuned": 0.1202178235345015,
+   "conflicts": 0
+  },
+  {
+   "seed": 5126,
+   "layout": "cross",
+   "load": 1044,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.16,
+   "sensorNoise": 0.72,
+   "platoon": 0.09,
+   "smart": {
+    "delay": 103.69605405405552,
+    "queue": 106.19553072625699,
+    "maxWait": 381.60000000001827,
+    "thr": 3180,
+    "ev": [
+     22.30000000000507,
+     19.09999999998263
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 165.96673773988215,
+    "queue": 172.68715083798884,
+    "maxWait": 461.10000000003635,
+    "thr": 2982,
+    "ev": [
+     56.400000000012824,
+     237.99999999978354
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 137.0161583734631,
+    "queue": 142.11731843575419,
+    "maxWait": 262.9999999999913,
+    "thr": 3128,
+    "ev": [
+     19.200000000004366,
+     89.09999999991896
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    31.8,
+    22.2,
+    53.7,
+    32.3
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.3751997811960538,
+   "gainVsTuned": 0.2431837581417764,
+   "conflicts": 0
+  },
+  {
+   "seed": 5127,
+   "layout": "cross",
+   "load": 581,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.08,
+   "sensorNoise": 1.3,
+   "platoon": 0.35,
+   "smart": {
+    "delay": 19.971308016877614,
+    "queue": 10.519553072625698,
+    "maxWait": 131.19999999999683,
+    "thr": 1838,
+    "ev": [
+     18.200000000004138,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 47.017382198952525,
+    "queue": 24.877094972067038,
+    "maxWait": 224.9999999999915,
+    "thr": 1804,
+    "ev": [
+     34.900000000007935,
+     50.19999999995434
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 23.067370644139487,
+    "queue": 12.05586592178771,
+    "maxWait": 111.89999999999792,
+    "thr": 1852,
+    "ev": [
+     34.900000000007935,
+     18.199999999983447
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    16,
+    7,
+    15.1,
+    12.1
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5752356451414145,
+   "gainVsTuned": 0.13421827199228098,
+   "conflicts": 0
+  },
+  {
+   "seed": 5128,
+   "layout": "cross",
+   "load": 711,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.08,
+   "sensorNoise": 1.26,
+   "platoon": 0.43,
+   "smart": {
+    "delay": 22.997444089456774,
+    "queue": 16.162011173184357,
+    "maxWait": 146.89999999999594,
+    "thr": 2464,
+    "ev": [
+     22.30000000000507,
+     21.799999999980173
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 53.84505836575916,
+    "queue": 38.41899441340782,
+    "maxWait": 290.5999999999976,
+    "thr": 2422,
+    "ev": [
+     85.00000000001933,
+     84.9999999999227
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 29.878380503144474,
+    "queue": 20.99441340782123,
+    "maxWait": 132.49999999999676,
+    "thr": 2490,
+    "ev": [
+     31.300000000007117,
+     81.99999999992542
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    15.2,
+    13.4,
+    25.9,
+    7.9
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5728959204902417,
+   "gainVsTuned": 0.23029817204997216,
+   "conflicts": 0
+  },
+  {
+   "seed": 5129,
+   "layout": "tee",
+   "load": 581,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.16,
+   "sensorNoise": 0.75,
+   "platoon": 0.21,
+   "smart": {
+    "delay": 19.848250000000068,
+    "queue": 8.77094972067039,
+    "maxWait": 150.39999999999574,
+    "thr": 1554,
+    "ev": [
+     18.200000000004138,
+     18.199999999983447
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 70.62503113325043,
+    "queue": 31.54189944134078,
+    "maxWait": 171.69999999999453,
+    "thr": 1448,
+    "ev": [
+     19.00000000000432,
+     18.199999999983447
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 83.56990049751495,
+    "queue": 37.229050279329606,
+    "maxWait": 173.8999999999944,
+    "thr": 1440,
+    "ev": [
+     46.900000000010664,
+     18.199999999983447
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    22.6,
+    26.6,
+    7.8
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.7189629557465007,
+   "gainVsTuned": 0.7624952299591372,
+   "conflicts": 0
+  },
+  {
+   "seed": 5130,
+   "layout": "tee",
+   "load": 391,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.16,
+   "sensorNoise": 0.72,
+   "platoon": 0.09,
+   "smart": {
+    "delay": 6.964537444933915,
+    "queue": 1.7988826815642458,
+    "maxWait": 65.50000000000055,
+    "thr": 892,
+    "ev": [
+     21.499999999980446,
+     16.79999999998472
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 18.847136563876816,
+    "queue": 4.793296089385475,
+    "maxWait": 80.69999999999969,
+    "thr": 886,
+    "ev": [
+     21.899999999980082,
+     27.999999999974534
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 10.815011037527613,
+    "queue": 2.636871508379888,
+    "maxWait": 36.00000000000024,
+    "thr": 892,
+    "ev": [
+     18.499999999983174,
+     27.999999999974534
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    11.3,
+    7
+   ],
+   "tunedCycleMul": 0.8,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6304723838908013,
+   "gainVsTuned": 0.3560304820062341,
+   "conflicts": 0
+  },
+  {
+   "seed": 5131,
+   "layout": "cross",
+   "load": 542,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.07,
+   "sensorNoise": 1.72,
+   "platoon": 0.3,
+   "smart": {
+    "delay": 21.95774155995345,
+    "queue": 10.497206703910615,
+    "maxWait": 145.799999999996,
+    "thr": 1686,
+    "ev": [
+     20.50000000000466,
+     21.499999999980446
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 47.97004608294895,
+    "queue": 23.11173184357542,
+    "maxWait": 253.59999999998988,
+    "thr": 1632,
+    "ev": [
+     66.4000000000151,
+     29.49999999997317
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 22.59477958236664,
+    "queue": 10.653631284916202,
+    "maxWait": 96.2999999999988,
+    "thr": 1676,
+    "ev": [
+     61.00000000001387,
+     29.49999999997317
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    8.2,
+    7.8,
+    10.2,
+    9.9
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5422614036687703,
+   "gainVsTuned": 0.02819403571037027,
+   "conflicts": 0
+  },
+  {
+   "seed": 5132,
+   "layout": "cross",
+   "load": 444,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.14,
+   "sensorNoise": 1.48,
+   "platoon": 0.41,
+   "smart": {
+    "delay": 17.437422360248583,
+    "queue": 6.223463687150838,
+    "maxWait": 109.69999999999804,
+    "thr": 1272,
+    "ev": [
+     16.69999999998481,
+     19.09999999998263
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 32.064767616191766,
+    "queue": 11.810055865921788,
+    "maxWait": 103.09999999999842,
+    "thr": 1302,
+    "ev": [
+     28.099999999974443,
+     29.899999999972806
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 16.853076923077047,
+    "queue": 6.11731843575419,
+    "maxWait": 59.500000000000576,
+    "thr": 1278,
+    "ev": [
+     16.69999999998481,
+     39.69999999996389
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    7,
+    10.3,
+    7.8
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.4561812339022474,
+   "gainVsTuned": -0.034672922923136174,
+   "conflicts": 0
+  },
+  {
+   "seed": 5133,
+   "layout": "cross",
+   "load": 604,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.19,
+   "sensorNoise": 0.23,
+   "platoon": 0.5,
+   "smart": {
+    "delay": 20.967649687220597,
+    "queue": 13.145251396648044,
+    "maxWait": 155.69999999999544,
+    "thr": 2192,
+    "ev": [
+     23.200000000005275,
+     18.499999999983174
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 57.947239263802906,
+    "queue": 36.70391061452514,
+    "maxWait": 185.99999999999372,
+    "thr": 2154,
+    "ev": [
+     28.300000000006435,
+     25.899999999976444
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 33.29876543209866,
+    "queue": 20.810055865921786,
+    "maxWait": 130.39999999999688,
+    "thr": 2216,
+    "ev": [
+     22.800000000005184,
+     22.99999999997908
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    12.1,
+    10.9,
+    28.5,
+    11.2
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6381596439518704,
+   "gainVsTuned": 0.3703175053148178,
+   "conflicts": 0
+  },
+  {
+   "seed": 5134,
+   "layout": "cross",
+   "load": 1100,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.13,
+   "sensorNoise": 1.75,
+   "platoon": 0.53,
+   "smart": {
+    "delay": 89.04582484725127,
+    "queue": 97.07821229050279,
+    "maxWait": 457.8000000000356,
+    "thr": 3482,
+    "ev": [
+     22.800000000005184,
+     33.59999999996944
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 167.6145088161241,
+    "queue": 184.74301675977654,
+    "maxWait": 477.6000000000401,
+    "thr": 3180,
+    "ev": [
+     68.80000000001564,
+     88.69999999991933
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 171.21101190476392,
+    "queue": 191.6759776536313,
+    "maxWait": 173.09999999999445,
+    "thr": 3188,
+    "ev": [
+     75.2000000000171,
+     109.3999999999005
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    55.3,
+    27.6,
+    51.2,
+    45.9
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.4687463187036153,
+   "gainVsTuned": 0.4799059718379389,
+   "conflicts": 0
+  },
+  {
+   "seed": 5135,
+   "layout": "corridor",
+   "load": 928,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.13,
+   "sensorNoise": 1.95,
+   "platoon": 0.06,
+   "smart": {
+    "delay": 73.29877005347552,
+    "queue": 152.48603351955308,
+    "maxWait": 286.99999999999676,
+    "thr": 6912,
+    "ev": [
+     26.500000000006025,
+     20.9999999999809
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 109.23748019017825,
+    "queue": 229.45810055865923,
+    "maxWait": 551.5000000000568,
+    "thr": 6696,
+    "ev": [
+     36.60000000000832,
+     28.29999999997426
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 118.56805954557221,
+    "queue": 251.9776536312849,
+    "maxWait": 278.8999999999949,
+    "thr": 6782,
+    "ev": [
+     71.70000000001625,
+     79.5999999999276
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    43.8,
+    15.6,
+    47,
+    37
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.32899614742243055,
+   "gainVsTuned": 0.38180003675186414,
+   "conflicts": 0
+  },
+  {
+   "seed": 5136,
+   "layout": "cross",
+   "load": 850,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.06,
+   "sensorNoise": 1.78,
+   "platoon": 0.35,
+   "smart": {
+    "delay": 20.66281833616301,
+    "queue": 13.77094972067039,
+    "maxWait": 147.4999999999959,
+    "thr": 2302,
+    "ev": [
+     18.700000000004252,
+     16.69999999998481
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 62.24193011647335,
+    "queue": 41.564245810055866,
+    "maxWait": 350.4000000000112,
+    "thr": 2248,
+    "ev": [
+     81.50000000001853,
+     28.29999999997426
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 29.966160337552758,
+    "queue": 20.51396648044693,
+    "maxWait": 73.5000000000001,
+    "thr": 2304,
+    "ev": [
+     43.1000000000098,
+     28.39999999997417
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    11.7,
+    7,
+    17.3,
+    11.5
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6680241390731831,
+   "gainVsTuned": 0.31046159723476685,
+   "conflicts": 0
+  },
+  {
+   "seed": 5137,
+   "layout": "cross",
+   "load": 1023,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.06,
+   "sensorNoise": 0.9,
+   "platoon": 0.52,
+   "smart": {
+    "delay": 30.732856253888993,
+    "queue": 27.558659217877096,
+    "maxWait": 199.69999999999294,
+    "thr": 3094,
+    "ev": [
+     20.50000000000466,
+     24.699999999977535
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 87.66803429271198,
+    "queue": 79.30167597765363,
+    "maxWait": 335.9000000000079,
+    "thr": 2882,
+    "ev": [
+     100.50000000002285,
+     80.29999999992697
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 52.33917334978357,
+    "queue": 46.977653631284916,
+    "maxWait": 222.19999999999166,
+    "thr": 3040,
+    "ev": [
+     36.400000000008276,
+     39.7999999999638
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    22.8,
+    15.9,
+    38.3,
+    10.7
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6494405685968041,
+   "gainVsTuned": 0.41281349538135037,
+   "conflicts": 0
+  },
+  {
+   "seed": 5138,
+   "layout": "corridor",
+   "load": 870,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.1,
+   "sensorNoise": 1.46,
+   "platoon": 0.53,
+   "smart": {
+    "delay": 37.40612831152244,
+    "queue": 65.25139664804469,
+    "maxWait": 215.69999999999203,
+    "thr": 6048,
+    "ev": [
+     23.899999999984857,
+     63.29999999994243
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 74.59701351776297,
+    "queue": 131.41899441340783,
+    "maxWait": 301.40000000000003,
+    "thr": 5884,
+    "ev": [
+     27.299999999981765,
+     104.8999999999046
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 63.68067359143795,
+    "queue": 112.5195530726257,
+    "maxWait": 338.50000000000847,
+    "thr": 6018,
+    "ev": [
+     35.89999999997394,
+     137.79999999987467
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    29.3,
+    9.4,
+    38,
+    19.8
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.498557294085033,
+   "gainVsTuned": 0.4125984195532788,
+   "conflicts": 0
+  },
+  {
+   "seed": 5139,
+   "layout": "cross",
+   "load": 645,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.04,
+   "sensorNoise": 1.51,
+   "platoon": 0.55,
+   "smart": {
+    "delay": 18.17278250303779,
+    "queue": 8.296089385474861,
+    "maxWait": 109.39999999999806,
+    "thr": 1618,
+    "ev": [
+     18.200000000004138,
+     23.699999999978445
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 40.21347773766506,
+    "queue": 18.480446927374302,
+    "maxWait": 195.49999999999318,
+    "thr": 1608,
+    "ev": [
+     24.80000000000564,
+     35.79999999996744
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 20.253527980535402,
+    "queue": 9.078212290502794,
+    "maxWait": 101.89999999999849,
+    "thr": 1620,
+    "ev": [
+     20.50000000000466,
+     37.79999999996562
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7.4,
+    7,
+    11.8,
+    8.1
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5480922435610025,
+   "gainVsTuned": 0.10273496447124209,
+   "conflicts": 0
+  },
+  {
+   "seed": 5140,
+   "layout": "tee",
+   "load": 384,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.18,
+   "sensorNoise": 0.34,
+   "platoon": 0.59,
+   "smart": {
+    "delay": 7.952877138413717,
+    "queue": 2.88268156424581,
+    "maxWait": 81.19999999999966,
+    "thr": 1254,
+    "ev": [
+     18.200000000004138,
+     19.399999999982356
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 21.970724191063358,
+    "queue": 7.849162011173185,
+    "maxWait": 77.69999999999986,
+    "thr": 1236,
+    "ev": [
+     18.200000000004138,
+     21.99999999997999
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 54.53925811437351,
+    "queue": 19.59776536312849,
+    "maxWait": 181.299999999994,
+    "thr": 1196,
+    "ev": [
+     28.90000000000657,
+     28.099999999974443
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.9,
+    17.7,
+    9.6
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6380238962879263,
+   "gainVsTuned": 0.8541806872081785,
+   "conflicts": 0
+  },
+  {
+   "seed": 5141,
+   "layout": "tee",
+   "load": 875,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.18,
+   "sensorNoise": 0.79,
+   "platoon": 0.38,
+   "smart": {
+    "delay": 151.5579646017807,
+    "queue": 114.26815642458101,
+    "maxWait": 162.79999999999504,
+    "thr": 2322,
+    "ev": [
+     25.90000000000589,
+     26.099999999976262
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 181.34266764924374,
+    "queue": 136.78212290502793,
+    "maxWait": 312.2000000000025,
+    "thr": 2234,
+    "ev": [
+     31.700000000007208,
+     21.399999999980537
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 212.75801024141882,
+    "queue": 161.43016759776538,
+    "maxWait": 210.19999999999234,
+    "thr": 2212,
+    "ev": [
+     29.100000000006617,
+     39.399999999964166
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    26,
+    33,
+    25.8
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.16424542240148998,
+   "gainVsTuned": 0.287650958806175,
+   "conflicts": 0
+  },
+  {
+   "seed": 5142,
+   "layout": "cross",
+   "load": 1053,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.09,
+   "sensorNoise": 0.32,
+   "platoon": 0.31,
+   "smart": {
+    "delay": 45.91936813186759,
+    "queue": 37.06703910614525,
+    "maxWait": 199.99999999999292,
+    "thr": 2786,
+    "ev": [
+     23.300000000005298,
+     27.49999999997499
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 151.95309555855846,
+    "queue": 125.4804469273743,
+    "maxWait": 480.3000000000407,
+    "thr": 2488,
+    "ev": [
+     24.10000000000548
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 66.99625595643225,
+    "queue": 54.67039106145251,
+    "maxWait": 169.99999999999463,
+    "thr": 2768,
+    "ev": [
+     27.80000000000632,
+     116.19999999989432
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    21.1,
+    21.2,
+    45.7,
+    31.1
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6978056421748147,
+   "gainVsTuned": 0.3145979954203857,
+   "conflicts": 0
+  },
+  {
+   "seed": 5143,
+   "layout": "cross",
+   "load": 606,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.07,
+   "sensorNoise": 0.11,
+   "platoon": 0.28,
+   "smart": {
+    "delay": 18.69384965831441,
+    "queue": 9.134078212290502,
+    "maxWait": 201.09999999999286,
+    "thr": 1722,
+    "ev": [
+     23.800000000005355,
+     18.99999999998272
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 39.01113610798624,
+    "queue": 19.189944134078214,
+    "maxWait": 137.79999999999646,
+    "thr": 1696,
+    "ev": [
+     34.1000000000077,
+     30.199999999972533
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 20.833636363636458,
+    "queue": 9.46368715083799,
+    "maxWait": 114.69999999999776,
+    "thr": 1722,
+    "ev": [
+     23.100000000005195,
+     28.099999999974443
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    9.2,
+    7,
+    12.4,
+    8.8
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5208073508403294,
+   "gainVsTuned": 0.10270826791701548,
+   "conflicts": 0
+  },
+  {
+   "seed": 5144,
+   "layout": "corridor",
+   "load": 498,
+   "block": true,
+   "outage": true,
+   "sensorMiss": 0.04,
+   "sensorNoise": 1.03,
+   "platoon": 0.21,
+   "smart": {
+    "delay": 32.22286970863084,
+    "queue": 32.547486033519554,
+    "maxWait": 195.79999999999316,
+    "thr": 3542,
+    "ev": [
+     18.199999999994134,
+     21.09999999998081
+    ],
+    "redRuns": 0,
+    "fallbackSec": 250
+   },
+   "iran": {
+    "delay": 70.77556879739883,
+    "queue": 72.54748603351955,
+    "maxWait": 195.69999999999317,
+    "thr": 3482,
+    "ev": [
+     18.199999999994134,
+     20.299999999981537
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 34.368705234159734,
+    "queue": 34.28491620111732,
+    "maxWait": 88.29999999999926,
+    "thr": 3526,
+    "ev": [
+     40.49999999997385,
+     29.699999999972988
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    8,
+    7,
+    10.4,
+    7
+   ],
+   "tunedCycleMul": 0.8,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.544717615751396,
+   "gainVsTuned": 0.062435739458584716,
+   "conflicts": 0
+  },
+  {
+   "seed": 5145,
+   "layout": "cross",
+   "load": 795,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.06,
+   "sensorNoise": 1.19,
+   "platoon": 0.2,
+   "smart": {
+    "delay": 32.61665603063148,
+    "queue": 28.46927374301676,
+    "maxWait": 194.09999999999326,
+    "thr": 2960,
+    "ev": [
+     21.899999999980082,
+     26.39999999997599
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 49.34977777777756,
+    "queue": 43.150837988826815,
+    "maxWait": 286.99999999999676,
+    "thr": 2936,
+    "ev": [
+     24.999999999977263,
+     62.49999999994316
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 45.147884615384285,
+    "queue": 38.86033519553072,
+    "maxWait": 269.4999999999928,
+    "thr": 2934,
+    "ev": [
+     26.599999999975807,
+     36.79999999996653
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    28.9,
+    10.8,
+    27,
+    17.5
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.3390718763212158,
+   "gainVsTuned": 0.2775595953499612,
+   "conflicts": 0
+  },
+  {
+   "seed": 5146,
+   "layout": "cross",
+   "load": 664,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.19,
+   "sensorNoise": 1.9,
+   "platoon": 0.12,
+   "smart": {
+    "delay": 36.9664901664143,
+    "queue": 27.089385474860336,
+    "maxWait": 149.2999999999958,
+    "thr": 2580,
+    "ev": [
+     23.29999999997881,
+     27.29999999997517
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 120.45661654136012,
+    "queue": 88.89944134078212,
+    "maxWait": 422.2000000000275,
+    "thr": 2294,
+    "ev": [
+     72.8999999999337
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 56.07720090293405,
+    "queue": 41.41899441340782,
+    "maxWait": 137.49999999999648,
+    "thr": 2530,
+    "ev": [
+     36.69999999996662,
+     57.499999999947704
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    16.6,
+    16.5,
+    22.1,
+    19.5
+   ],
+   "tunedCycleMul": 1.25,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.6931136601058236,
+   "gainVsTuned": 0.3407928789027671,
+   "conflicts": 0
+  },
+  {
+   "seed": 5147,
+   "layout": "corridor",
+   "load": 498,
+   "block": true,
+   "outage": false,
+   "sensorMiss": 0.15,
+   "sensorNoise": 0.91,
+   "platoon": 0.54,
+   "smart": {
+    "delay": 22.107400194741775,
+    "queue": 25.43016759776536,
+    "maxWait": 158.99999999999525,
+    "thr": 4008,
+    "ev": [
+     54.40000000001237,
+     18.7999999999829
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 45.41580459770103,
+    "queue": 52.6536312849162,
+    "maxWait": 133.5999999999967,
+    "thr": 3996,
+    "ev": [
+     97.80000000002224,
+     30.299999999972442
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 29.353526570048196,
+    "queue": 33.44692737430167,
+    "maxWait": 77.39999999999988,
+    "thr": 3994,
+    "ev": [
+     68.10000000001548,
+     39.29999999996426
+    ],
+    "evRisky": 2,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    12.3,
+    7,
+    13,
+    7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5132223156548269,
+   "gainVsTuned": 0.24685709766472275,
+   "conflicts": 0
+  },
+  {
+   "seed": 5148,
+   "layout": "cross",
+   "load": 364,
+   "block": false,
+   "outage": true,
+   "sensorMiss": 0.19,
+   "sensorNoise": 1.44,
+   "platoon": 0.21,
+   "smart": {
+    "delay": 16.645513866231752,
+    "queue": 5.575418994413408,
+    "maxWait": 120.09999999999745,
+    "thr": 1198,
+    "ev": [
+     18.200000000004138,
+     21.399999999980537
+    ],
+    "redRuns": 0,
+    "fallbackSec": 240
+   },
+   "iran": {
+    "delay": 33.85569620253161,
+    "queue": 11.681564245810057,
+    "maxWait": 102.39999999999846,
+    "thr": 1208,
+    "ev": [
+     18.200000000004138,
+     28.999999999973625
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 17.181803542673226,
+    "queue": 5.927374301675978,
+    "maxWait": 46.20000000000039,
+    "thr": 1204,
+    "ev": [
+     24.90000000000566,
+     20.699999999981173
+    ],
+    "evRisky": 0,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    7,
+    7,
+    10.7,
+    7
+   ],
+   "tunedCycleMul": 1,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5083393421699283,
+   "gainVsTuned": 0.031212653264805934,
+   "conflicts": 0
+  },
+  {
+   "seed": 5149,
+   "layout": "tee",
+   "load": 702,
+   "block": false,
+   "outage": false,
+   "sensorMiss": 0.09,
+   "sensorNoise": 1.82,
+   "platoon": 0.58,
+   "smart": {
+    "delay": 17.747523709167623,
+    "queue": 9.150837988826815,
+    "maxWait": 84.89999999999945,
+    "thr": 1852,
+    "ev": [
+     56.3000000000128,
+     20.299999999981537
+    ],
+    "redRuns": 0,
+    "fallbackSec": 0
+   },
+   "iran": {
+    "delay": 38.9159496327382,
+    "queue": 20.614525139664803,
+    "maxWait": 134.39999999999665,
+    "thr": 1820,
+    "ev": [
+     59.10000000001344,
+     26.699999999975716
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tuned": {
+    "delay": 91.84744525548189,
+    "queue": 48.832402234636874,
+    "maxWait": 270.29999999999296,
+    "thr": 1712,
+    "ev": [
+     338.4000000000651,
+     20.499999999981355
+    ],
+    "evRisky": 1,
+    "redRuns": 0
+   },
+   "tunedPlan": [
+    13.8,
+    27.2,
+    16
+   ],
+   "tunedCycleMul": 1.6,
+   "smartSameAcrossBaselines": true,
+   "gainVsIran": 0.5439524442636896,
+   "gainVsTuned": 0.8067717217414018,
+   "conflicts": 0
+  }
+ ]
+}

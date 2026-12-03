@@ -51,3 +51,39 @@ test('deterministic: same seed gives same result', () => {
   const run = () => { const w = new T.World('cross', {}, 42); w.setRate(600); for (let i = 0; i < 3000; i++) w.step(0.1); return w.smart.metrics().done; };
   assert.strictEqual(run(), run());
 });
+
+function lightConflicts(w) {
+  let v = 0;
+  [w.base, w.smart].forEach(s => s.net.nodes.forEach(n => {
+    const on = n.connList.filter(c => s.light(n, c.a, c.turn) !== 'R');
+    for (const a of on) for (const b of on) if (a.a !== b.a && a.conflicts.includes(b) && !(a.turn === 3 && !n.protected)) v++;
+  }));
+  return v;
+}
+
+for (const scn of Object.keys(T.SCENARIOS)) {
+  test(`v2: lights never show two conflicting movements, incl. overlaps, EVs and sensor failure (${scn})`, () => {
+    const w = new T.World(scn, { leftMode: 'protected' }, 11); w.setRate(1000);
+    w.demand.entries.forEach((e, i) => { e.weight = [0.4, 1.3, 0.6, 0.9][w.base.net.entries[i].toSide]; });
+    let bad = 0;
+    for (let i = 0; i < 9000; i++) {
+      if (i === 1500) w.addEV('amb'); if (i === 2600) w.addEV('fire'); if (i === 2700) w.addEV('police');
+      w.opts.fault = i > 5000 && i < 6500;
+      w.step(0.1); bad += lightConflicts(w); if (i % 5 === 0) bad += conflicts(w);
+    }
+    assert.strictEqual(bad, 0);
+    assert.ok(w.smart.net.nodes.some(n => n.phases.some(p => p.kind === 'S')) || scn === 'tee');
+  });
+}
+
+test('v1 is still selectable and differs from v2', () => {
+  const run = algo => { const w = new T.World('cross', { leftMode: 'protected', algo }, 42); w.setRate(950); for (let i = 0; i < 6000; i++) w.step(0.1); return w.smart.metrics().avgStopAll; };
+  assert.notStrictEqual(run('v1'), run('v2'));
+});
+
+test('v2 beats a fixed plan TUNED for the demand by >=25% in heavy random traffic (held-out seeds)', () => {
+  const D = require('../bench/dev.js'), S = require('../bench/stress.js');
+  let g = 0; const seeds = [7003, 7007, 7031];
+  for (const sd of seeds) { const c = D.heavy(sd), b = D.baseline(c), r = S.runOnce(D.copy(c), null); g += 1 - r.smart.delay / b.best; }
+  assert.ok(g / seeds.length >= 0.25, 'gain ' + g / seeds.length);
+});
