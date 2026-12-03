@@ -24,7 +24,9 @@
   var KIND_FA = { car: 'خودرو', moto: 'موتور', amb: 'آمبولانس', fire: 'آتش‌نشانی', police: 'پلیس' };
   var CRAWL = 6;
 
-  var TUNE = { ratio: 2.2, off: 4, minT: 13, minL: 10, leftThr: 2.7, gap: 2, maxL: 23, maxT: 68, waitDiv: 25, dynAR: 1 };
+  var TUNE = { ratio: 2.2, off: 4, minT: 13, minL: 10, leftThr: 2.7, gap: 2, maxL: 23, maxT: 68, waitDiv: 25, dynAR: 1,
+    // v2 decision layer (single-approach phases, overlaps, start-vs-stop pressure). Safety values above are shared and unchanged.
+    algo: 'v2', r2: 4, o2: 4, g2: 2, maxT2: 68, maxL2: 23, maxS2: 68, leftThr2: 2.7, single: 1, overlap: 1 };
   var opp = function (s) { return (s + 2) % 4; };
   var right = function (dx, dy) { return [-dy, dx]; };
 
@@ -231,6 +233,29 @@
     this.rng = mulberry32(4242 + (mode === 'smart' ? 17 : 0));
     var NL = this.net.lanes; this.pending = this.net.entries.map(function () { var a = []; for (var i = 0; i < NL; i++) a.push([]); return a; });
     this.vehs = [];
+    this.v2 = mode === 'smart' && (opts.algo || TUNE.algo) === 'v2' && this.net.protected;   // v2 is built for protected-left layouts (Mashhad); permissive keeps v1
+    if (this.v2 && TUNE.single && this.net.protected) this.net.nodes.forEach(function (n) {
+      // dual-ring style: one approach gets all its movements (through, right, left). Never conflicts: all start from one side.
+      n.nStd = n.phases.length;
+      for (var sd = 0; sd < 4; sd++) {
+        if (!n.inL[sd] || !n.sides[sd]) continue;
+        var hasL = n.sides[(opp(sd) + 3) % 4], hasT = n.sides[opp(sd)];
+        if (!hasL || !hasT) continue;                      // T-junction stems already have an all-movement phase
+        n.phases.push({ sides: [sd], turns: [0, 1, 3], kind: 'S', name: SIDE_FA[sd] + ' · همه‌ی حرکت‌ها' });
+      }
+    });
+    this.net.nodes.forEach(function (n) {
+      if (n.nStd == null) n.nStd = n.phases.length;
+      n.phases.forEach(function (ph) {
+        ph.mov = {}; ph.grp = {};
+        ph.sides.forEach(function (sd) {
+          ph.turns.forEach(function (t) { ph.mov[sd * 4 + t] = true; });
+          if (ph.kind === 'L') ph.grp[sd + 'L'] = true;
+          else if (ph.kind === 'T') ph.grp[sd + 'T'] = true;
+          else { ph.grp[sd + 'T'] = true; if (ph.turns.indexOf(3) >= 0 && n.protected) ph.grp[sd + 'L'] = true; }
+        });
+      });
+    });
     this.stats = { n: 0, sumStop: 0, sumTravel: 0, sumStops: 0, redRuns: 0, rejected: 0, risky: 0, ev: [], recent: [], preempts: 0 };
     this.log = []; this.evLog = []; this.lastLogAt = {};
     var self = this;
@@ -261,6 +286,7 @@
 
   Sim.prototype.light = function (node, side, turn) {
     var sg = node.sig;
+    if (this.v2 && TUNE.overlap && sg.state !== 'G' && sg.keep && sg.keep[side * 4 + (turn || 0)]) return 'G';
     if (sg.state === 'AR') return 'R';
     var ph = node.phases[sg.phase];
     if (ph.sides.indexOf(side) >= 0 && ph.turns.indexOf(turn || 0) >= 0) return sg.state === 'Y' ? 'Y' : 'G';
@@ -285,7 +311,7 @@
   Sim.prototype.request = function (node, target, reason, emerg, force) {
     var sg = node.sig;
     if (sg.state !== 'G') {
-      if (emerg && sg.target !== target) { sg.target = target; }
+      if (emerg && sg.target !== target) this.setTarget(node, target);
       return false;
     }
     if (target === sg.phase) return false;
@@ -296,15 +322,27 @@
       return false;
     }
     sg.state = 'Y'; sg.t = 0; sg.target = target; sg.hold = false;
+    sg.keep = null;
+    if (this.v2 && TUNE.overlap) {
+      var a = node.phases[sg.phase].mov, b = node.phases[target].mov, k = null;
+      for (var m in a) if (b[m]) { k = k || {}; k[m] = true; }
+      sg.keep = k;
+    }
     return true;
+  };
+  // change the next phase while in yellow / all-red. Allowed only if every movement kept green (overlap) stays green in it.
+  Sim.prototype.setTarget = function (node, p) {
+    var sg = node.sig;
+    if (sg.keep) { var mv = node.phases[p].mov; for (var m in sg.keep) if (!mv[m]) return false; }
+    sg.target = p; return true;
   };
   Sim.prototype.advanceSignal = function (node, dt) {
     var sg = node.sig; sg.t += dt;
     if (sg.state === 'G') sg.greenElapsed += dt;
     else if (sg.state === 'Y' && sg.t >= YELLOW) { sg.state = 'AR'; sg.t = 0; }
-    else if (sg.state === 'AR' && (sg.t >= ALLRED || (this.mode === 'smart' && TUNE.dynAR && sg.t >= 1.0 && node.connList.every(function (c) { return !c.vehicles.length; })))) {
+    else if (sg.state === 'AR' && (sg.t >= ALLRED || (this.mode === 'smart' && TUNE.dynAR && sg.t >= 1.0 && node.connList.every(function (c) { return !c.vehicles.length || (sg.keep && sg.keep[c.a * 4 + c.turn]); })))) {
       sg.state = 'G'; sg.phase = sg.target != null ? sg.target : (sg.phase + 1) % node.phases.length;
-      sg.target = null; sg.t = 0; sg.greenElapsed = 0; sg.holdT = 0;
+      sg.target = null; sg.t = 0; sg.greenElapsed = 0; sg.holdT = 0; sg.keep = null;
     }
   };
 
@@ -313,7 +351,7 @@
     var sg = node.sig; if (sg.state !== 'G') return;
     var plan = this.mode === 'fixed' && this.opts.fixedPlan;   // optional per-phase green times (e.g. Webster-tuned baseline)
     var dur = plan ? plan[sg.phase % plan.length] : (node.phases[sg.phase].kind === 'L' ? leftG : green);
-    if (sg.greenElapsed >= dur) this.request(node, (sg.phase + 1) % node.phases.length, 'fixed', false, true);
+    if (sg.greenElapsed >= dur) this.request(node, sg.phase >= node.nStd ? 0 : (sg.phase + 1) % node.nStd, 'fixed', false, true);
   };
 
   Sim.prototype.perceive = function (node) {
@@ -415,11 +453,45 @@
       } else if (sg.state === 'G') {
         this.request(node, p, 'emergency', true, false);
       } else if (sg.target !== p) {
-        sg.target = p;
+        this.setTarget(node, p);
       }
       return true;
     }
     return false;
+  };
+
+  Sim.prototype.grpVal = function (node, g) {
+    var v = node.pv[+g[0]]; if (!v) return { p: 0, near: 0, w: 0 };
+    return g[1] === 'L' ? { p: v.pL, near: v.nearL, w: v.wL } : { p: v.pT, near: v.nearT, w: v.wT };
+  };
+  Sim.prototype.decideV2 = function (node) {
+    var sg = node.sig, np = node.phases.length, cur = sg.phase, cph = node.phases[cur], self = this, g, p;
+    var gv = {}; node.phases.forEach(function (ph) { for (g in ph.grp) if (!gv[g]) gv[g] = self.grpVal(node, g); });
+    sg.gapG = sg.gapG || {};
+    for (g in gv) sg.gapG[g] = gv[g].near === 0 ? (sg.gapG[g] || 0) + 1 : 0;
+    var maxG = cph.kind === 'L' ? TUNE.maxL2 : (cph.kind === 'S' ? TUNE.maxS2 : TUNE.maxT2);
+    var bestP = -1, bestNet = -1e9, why = '', starveP = -1, starveW = 0, info = null;
+    for (p = 0; p < np; p++) {
+      if (p === cur) continue;
+      var ph = node.phases[p], start = 0, stop = 0, gapOK = true, wNew = 0, onlyL = true;
+      for (g in ph.grp) if (!cph.grp[g]) { start += gv[g].p; if (gv[g].w > wNew) wNew = gv[g].w; if (g[1] !== 'L') onlyL = false; }
+      for (g in cph.grp) if (!ph.grp[g]) { stop += Math.max(0, gv[g].p); if ((sg.gapG[g] || 0) < TUNE.g2) gapOK = false; }
+      if (start <= 0) continue;
+      var thr = onlyL ? TUNE.leftThr2 : 0.8, r = '';
+      if (gapOK && start > thr) r = 'صف حرکت‌هایی که قطع می‌شوند خالی شد';
+      else if (start > TUNE.r2 * stop + TUNE.o2 && (!onlyL || start > TUNE.leftThr2)) r = 'فشار حرکت‌های جدید خیلی بیشتر از حرکت‌هایی است که قطع می‌شوند';
+      else if (sg.greenElapsed >= maxG && start > 0.5) r = 'سقف سبز رسید';
+      if (wNew >= MAX_WAIT && wNew > starveW && sg.greenElapsed >= (cph.kind === 'L' ? 12 : 30)) { starveW = wNew; starveP = p; }
+      if (!r) continue;
+      var net = start - stop;
+      if (net > bestNet) { bestNet = net; bestP = p; why = r; info = [stop, start]; }
+    }
+    var pc = 0; for (g in cph.grp) pc += gv[g].p;
+    node.lastPressure = [pc, info ? info[1] : 0];                 // shown in the live lab's inspector
+    if (starveP >= 0) { bestP = starveP; why = 'سقف انتظار یک ورودی رسید (ضد گرسنگی)'; }
+    if (bestP < 0) return;
+    if (this.request(node, bestP, 'decider', false, false))
+      this.say('چهارراه ' + (node.id + 1) + ': رفتن به «' + node.phases[bestP].name + '» — ' + why + (info ? ' (قطع ' + info[0].toFixed(1) + ' / شروع ' + info[1].toFixed(1) + ')' : ''), 'decide', null);
   };
 
   Sim.prototype.smartCtl = function (node) {
@@ -429,6 +501,7 @@
     else sg.hold = false;
     if (sg.state !== 'G') return;
     if (node.fallback) { this.fixedCtl(node, 30, 10); return; }
+    if (this.v2) { this.decideV2(node); return; }
     var np = node.phases.length, cur = sg.phase, P = [], Wt = [], p;
     for (p = 0; p < np; p++) { P[p] = this.phasePressure(node, p); Wt[p] = this.phaseWait(node, p); }
     var Pc = P[cur], best = -1, bp = -1e9, wi = -1, wv = 0;

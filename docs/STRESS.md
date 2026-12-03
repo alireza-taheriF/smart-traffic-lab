@@ -1,48 +1,86 @@
 # Stress test: random "Mashhad-like" conditions
 
-`node bench/stress.js 150 5000` → `results/stress.json` (150 runs, 300 s warm-up + 1800 s measured per run).
+Two test sets, both with conditions drawn at random for every run:
+- `node bench/stress.js 150 5000` → `results/stress.json`: all loads, 150 runs.
+- `node bench/dev.js 7000 30` and `node bench/dev.js 7030 30` → `results/heavy-heldout.json`: heavy traffic only, 60 runs.
 
-Each run draws its own random conditions:
-- **Demand:** 350–1150 veh/h on main entries, side roads at 30–90 %, one direction up to 1.5× heavier (tidal), a rush-hour bump at a random time.
-- **Arrivals:** platoons from upstream signals (on/off arrivals up to ±60 %).
-- **Traffic mix:** left-turn share 10–35 % and right-turn share 10–25 % per entry; 15–30 % motorcycles.
+Each run lasts 300 s warm-up plus 1800 s measured. The conditions are:
+- **Demand:** 350–1150 veh/h on the main entries. Side roads carry 30–90 % of that. One direction can be up to 1.5× heavier (tidal flow). A rush-hour peak arrives at a random time.
+- **Arrivals:** platoons from upstream signals, with arrival rate swinging up to ±60 %.
+- **Traffic mix:** per entry, 10–35 % turn left and 10–25 % turn right. 15–30 % of vehicles are motorcycles.
 - **Camera:** misses 4–20 % of vehicles, plus a random over- or under-count.
-- **Disturbances:** in half the runs a car stops in the curb lane 25 m before the stop line for 2 min. In 30 % of runs all sensors fail for 4 min.
+- **Lane blockage:** in half the runs, a car stops in the curb lane 25 m before the stop line for 2 min.
+- **Sensor outage:** in 30 % of runs, all sensors fail for 4 min.
 - **Emergency vehicles:** 2 ambulances per run.
-- **Layouts:** 4-way 79 runs, corridor 30, T-junction 25, 2×2 grid 16 (protected left).
+- **Layouts:** 4-way, 3-junction corridor, T-junction and 2×2 grid, all with protected left turns.
 
-Both baselines see the identical vehicle stream:
-- **Iran plan:** the current fixed plan, 35 s through / 12 s left.
-- **Tuned fixed:** a fixed plan tuned *for that run's true demand*. Splits come from Webster, the best of 4 cycle lengths is kept, and the Iran plan is kept too if it is better. This is an optimistic baseline: a real fixed plan never knows the demand this well.
+## Opponents
+Both opponents see the identical vehicle stream.
+- **Iran plan:** fixed, 35 s through / 12 s left.
+- **Best fixed plan:** tuned *for that run's true demand*.
+  - Webster splits are computed for 4 cycle lengths (0.8×, 1×, 1.25×, 1.6× the Webster cycle).
+  - The best of those, or the Iran plan if it is better, is kept.
+  - This opponent is stronger than any real fixed plan, which never knows the demand exactly.
 
-## Results (reduction of mean stopped time per vehicle, all vehicles incl. still-queued)
+## No tuning leakage
+- v2 was tuned only on the heavy runs with seeds 9000–9039 (`bench/dev.js 9000 40`).
+- The 60 heavy runs above use seeds 7000–7059. They were run once, after tuning was frozen.
+- The 150-run set uses seeds 5000–5149 and was never used for tuning either.
 
-| Subset | n | vs Iran plan: mean | median | worst 10 % | vs tuned fixed: mean | median | worst 10 % | runs worse than tuned |
-|---|--:|--:|--:|--:|--:|--:|--:|--:|
-| All | 150 | 46 % | 50 % | 18 % | 20 % | 18 % | 3 % | 9 |
-| 4-way | 79 | 44 % | 49 % | 16 % | 13 % | 15 % | 0 % | 7 |
-| Corridor | 30 | 54 % | 56 % | 37 % | 23 % | 22 % | 10 % | 0 |
-| T-junction | 25 | 41 % | 50 % | 7 % | 39 % | 40 % | 7 % | 2 |
-| Grid 2×2 | 16 | 48 % | 48 % | 42 % | 18 % | 15 % | 8 % | 0 |
-| Load < 600 | 50 | 55 % | 55 % | 45 % | 23 % | 20 % | 7 % | 0 |
-| Load 600–900 | 69 | 49 % | 51 % | 27 % | 22 % | 22 % | 6 % | 2 |
-| Load ≥ 900 | 31 | 27 % | 21 % | 5 % | 9 % | 7 % | −5 % | 7 |
-| Lane blocked | 76 | 45 % | 48 % | 16 % | 19 % | 18 % | 4 % | 5 |
-| Sensor outage | 47 | 42 % | 49 % | 10 % | 16 % | 15 % | 3 % | 4 |
+## Results: heavy traffic (900–1150 veh/h), 60 held-out runs
 
-Mean stopped time per vehicle across all runs: Iran plan 95 s, tuned fixed 67 s, adaptive 56 s.
+The numbers are the reduction in mean stopped time per vehicle, counting every vehicle, including those still queued at the end.
 
-### Other results
-- **Safety:** 0 conflicting greens and 0 red-light runs by the adaptive controller, in all 150 × 5 simulations.
+| Controller | vs best fixed: mean | median | worst 10 % | worst run | runs ≥ 30 % | runs worse than fixed |
+|---|--:|--:|--:|--:|--:|--:|
+| **v2** | **34 %** | **35 %** | **16 %** | −2.5 % | 37 / 60 | 1 |
+| v1 (previous) | 14 % | 13 % | −3 % | −12 % | 5 / 60 | 7 |
+
+- v2 vs the Iran plan: 44 % mean reduction.
+- Mean stopped time per vehicle: Iran plan 186 s, best fixed 157 s, v2 107 s.
+- v2 by layout:
+
+  | Layout | mean | worst run |
+  |---|--:|--:|
+  | Corridor | 45 % | 25 % |
+  | 4-way | 36 % | 14 % |
+  | 2×2 grid | 35 % | −2 % |
+  | T-junction | 20 % | 6 % |
+
+## Results: all loads, 150 runs
+
+| Subset | n | v2 vs Iran: mean | v2 vs best fixed: mean | median | worst 10 % | worst run | v1 vs best fixed: mean |
+|---|--:|--:|--:|--:|--:|--:|--:|
+| All | 150 | 55 % | **33 %** | 31 % | 12 % | −3 % | 20 % |
+| Load < 600 | 50 | 55 % | 25 % | 23 % | 4 % | −3 % | 23 % |
+| Load 600–900 | 69 | 59 % | 38 % | 36 % | 23 % | 10 % | 22 % |
+| Load ≥ 900 | 31 | 47 % | **34 %** | 33 % | 22 % | **15 %** | 9 % |
+| 4-way | 79 | 55 % | 29 % | 29 % | 10 % | −3 % | 13 % |
+| Corridor | 30 | 60 % | 32 % | 30 % | 9 % | 6 % | 23 % |
+| T-junction | 25 | 50 % | 48 % | 53 % | 17 % | 15 % | 39 % |
+| Grid 2×2 | 16 | 55 % | 29 % | 32 % | 11 % | 9 % | 18 % |
+| Lane blocked | 76 | 53 % | 30 % | 29 % | 10 % | −1 % | 19 % |
+| Sensor outage | 47 | 51 % | 27 % | 28 % | 9 % | −3 % | 16 % |
+
+- **Mean stopped time per vehicle:** Iran plan 95 s, best fixed 67 s, v1 56 s, v2 44 s.
+- **Longest single wait:** Iran plan 1440 s, best fixed 536 s, v1 903 s, v2 470 s. Runs where some vehicle waited over 5 min: 20 with the best fixed plan, 22 with v1, 14 with v2.
+- **Throughput:** 2849 veh/h with the Iran plan, 3008 veh/h with v2.
 - **Ambulances (298 trips):**
   - Iran plan: mean 61.5 s, 90th percentile 112 s, 183 risky red-light crossings.
-  - Adaptive: mean 32.8 s, 90th percentile 43 s, no red-light crossings.
-- **Throughput:** adaptive 2952 veh/h vs 2849 veh/h for the Iran plan.
+  - v2: mean 29.3 s, 90th percentile 42 s, no red-light crossings.
+
+## Safety
+There were 0 conflicting green/yellow signals and 0 vehicles in conflicting paths inside the box, in every run of both sets and in every benchmark. The signal-level check runs every 0.1 s. v2 also never runs a red light.
 
 ## Honest reading
-- About half of the headline 50 % gain comes from the current plan being badly matched to demand. Against a well-tuned fixed plan the adaptive controller still wins in 141 of 150 runs, by about **20 % on average**.
-- **Weak spot: heavy load (≥ 900 veh/h per main entry).** The gain shrinks to about 9 % against the tuned plan. In 7 of 31 such runs the adaptive controller was worse, by up to 11 %.
-- **Long maximum waits:**
-  - 22 runs had a vehicle waiting over 5 min. The tuned plan had 20 such runs and the Iran plan 75.
-  - The worst was 903 s, in the 2×2 grid at 865 veh/h. That is spillback crawl in an overloaded network, not a skipped phase.
-- **Still not modelled:** pedestrians, illegal U-turns and lane changes, buses, real Mashhad geometry and counts. Only a field pilot with logged camera data can confirm real-world performance.
+- The original goal was "at least 30 % better than the best current plan in the worst conditions":
+  - **Met on average** in heavy traffic: 34 % on the held-out heavy runs, and 34 % on the load ≥ 900 subset of the 150-run set.
+  - **Not met in every run:** 23 of the 60 heavy runs gain less than 30 %. The T-junction averages only 20 %. One 2×2 grid run near gridlock is 2.5 % worse.
+  - Near physical capacity no signal plan can help much, because the road simply cannot carry more cars.
+- **Where the gain comes from (ablation, heavy held-out runs):**
+  - Most of it comes from **single-approach phases**: without them v2 drops to 17 %.
+  - **Overlaps** come next: without them v2 drops to 26 %.
+  - A fixed plan could also use single-approach phases. Mashhad's current plans do not, so part of the gain is a better phase structure, not only adaptivity.
+- **At light load (< 600 veh/h)** the gain over a tuned plan is 25 % on average. Two runs are within 3 % of the fixed plan.
+- **Ambulances behind queues** longer than the modelled 125 m road wait outside the detection area. This happens with every controller, at worst about 9 minutes. GPS/LoRa detection further upstream (EVP-12) is the real fix.
+- **Not modelled:** pedestrians, illegal U-turns and lane changes, buses, and real Mashhad geometry and counts. A field pilot with logged camera data is required before any real-world claim.

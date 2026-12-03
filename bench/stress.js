@@ -86,7 +86,7 @@ function websterPlan(w, c, m) {
 function runOnce(c, plan) {
   const w = new T.World(c.layout, { leftMode: 'protected', sensorMiss: c.sensorMiss, sensorNoise: c.sensorNoise, fixedPlan: plan || null }, c.seed);
   w.setRate(c.base); installDemand(w, c);
-  const steps = (WARM + MEAS) / DT; let reset = false, viol = 0, blocked = null, fb = 0;
+  const steps = (WARM + MEAS) / DT; let reset = false, viol = 0, sigViol = [0, 0], blocked = null, fb = 0;
   const q = { a: 0, b: 0, n: 0 }, mw = { a: 0, b: 0 }, d0 = [0, 0];
   const evDone = [false, false];
   for (let i = 0; i < steps; i++) {
@@ -115,6 +115,11 @@ function runOnce(c, plan) {
     w.step(DT);
     if (reset) {
       if (i % 100 === 0) { const a = w.base.metrics(), b = w.smart.metrics(); q.a += a.queue; q.b += b.queue; q.n++; mw.a = Math.max(mw.a, a.maxWait); mw.b = Math.max(mw.b, b.maxWait); if (w.smart.net.nodes.some(n => n.fallback)) fb++; }
+      // signal-level safety: no two conflicting movements may show green/yellow together (checked every 0.1 s)
+      [w.base, w.smart].forEach((sim, si) => sim.net.nodes.forEach(n => {
+        const on = n.connList.filter(cn => sim.light(n, cn.a, cn.turn) !== 'R');
+        for (const x of on) for (const y of on) if (x.a !== y.a && x.conflicts.includes(y) && !(x.turn === 3 && !n.protected)) sigViol[si]++;
+      }));
       if (i % 5 === 0) [w.base, w.smart].forEach(s => s.net.nodes.forEach(n => {
         const o = n.connList.filter(cn => cn.vehicles.length);
         for (const x of o) for (const y of o) if (x !== y && x.conflicts.includes(y)) viol++;
@@ -126,10 +131,12 @@ function runOnce(c, plan) {
   return {
     fixed: { delay: a.avgStopAll, queue: q.a / q.n, maxWait: mw.a, thr: (w.base.stats.n - d0[0]) * 3600 / MEAS, ev: ev(w.base), evRisky: w.base.stats.risky, redRuns: w.base.stats.redRuns },
     smart: { delay: b.avgStopAll, queue: q.b / q.n, maxWait: mw.b, thr: (w.smart.stats.n - d0[1]) * 3600 / MEAS, ev: ev(w.smart), redRuns: w.smart.stats.redRuns, fallbackSec: fb * 10 },
-    conflicts: viol,
+    conflicts: viol, sigViolFixed: sigViol[0], sigViolSmart: sigViol[1],
   };
 }
 
+module.exports = { drawConditions, installDemand, websterPlan, runOnce, profile, WARM, MEAS };
+if (require.main === module) {
 const rows = [];
 const t0 = Date.now();
 for (let k = 0; k < RUNS; k++) {
@@ -155,3 +162,4 @@ for (let k = 0; k < RUNS; k++) {
 fs.mkdirSync(path.join(__dirname, '..', 'results'), { recursive: true });
 fs.writeFileSync(path.join(__dirname, '..', 'results', 'stress.json'), JSON.stringify({ runs: RUNS, seed0: SEED0, warm: WARM, meas: MEAS, rows }, null, 1));
 console.log(`done in ${((Date.now() - t0) / 1000).toFixed(0)} s`);
+}

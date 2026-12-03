@@ -4,15 +4,14 @@ const fs = require('fs'), path = require('path');
 const T = require('../src/traffic-core.js');
 const FULL = Object.assign({}, T.TUNE);
 const VARIANTS = [
-  ['full', {}],
-  ['without dynamic all-red', { dynAR: 0 }],
-  ['without left-phase skipping (leftThr=0.8)', { leftThr: 0.8 }],
-  ['long minimum green (25 s) / lazy switching', { minT: 25, ratio: 3, off: 8 }],
-  ['no queue-aware green (gap-out only, ratio=99)', { ratio: 99, off: 99 }],
-  ['without anti-starvation weight (waitDiv=1e9)', { waitDiv: 1e9 }],
-  ['coarse gap-out (gap=6 s)', { gap: 6 }]
+  ['v2 full', {}],
+  ['v2 without single-approach phases', { single: 0 }],
+  ['v2 without overlaps', { overlap: 0 }],
+  ['v2 with the old switching ratio (2.2)', { r2: 2.2 }],
+  ['v2 without dynamic all-red', { dynAR: 0 }],
+  ['v1 (previous algorithm)', { algo: 'v1' }]
 ];
-const RATES = [750, 950, 1100], K = 5, res = [];
+const RATES = [750, 950, 1100, 1300], K = 5, res = [];
 for (const [name, cfg] of VARIANTS) {
   const row = { name, gains: [] };
   for (const rate of RATES) {
