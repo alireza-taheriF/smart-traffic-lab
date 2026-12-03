@@ -311,12 +311,14 @@
   /* --- controllers (decide once per second) --- */
   Sim.prototype.fixedCtl = function (node, green, leftG) {
     var sg = node.sig; if (sg.state !== 'G') return;
-    var dur = node.phases[sg.phase].kind === 'L' ? leftG : green;
+    var plan = this.mode === 'fixed' && this.opts.fixedPlan;   // optional per-phase green times (e.g. Webster-tuned baseline)
+    var dur = plan ? plan[sg.phase % plan.length] : (node.phases[sg.phase].kind === 'L' ? leftG : green);
     if (sg.greenElapsed >= dur) this.request(node, (sg.phase + 1) % node.phases.length, 'fixed', false, true);
   };
 
   Sim.prototype.perceive = function (node) {
-    var health = this.opts.fault ? 0.12 : 0.96, self = this;
+    var health = this.opts.fault ? 0.12 : (this.opts.sensorMiss != null ? 1 - this.opts.sensorMiss : 0.96), self = this;
+    var noise = this.opts.fault ? 0 : (this.opts.sensorNoise || 0);   // optional: random over/under-count per approach (stress tests)
     node.conf = this.opts.fault ? 0.1 + 0.1 * this.rng() : 0.93 + 0.06 * this.rng();
     for (var s = 0; s < 4; s++) {
       var Ls = node.inL[s]; if (!Ls) { node.pv[s] = null; continue; }
@@ -336,6 +338,7 @@
         var load = cnt / (through.length * through[0].len / 7.6);
         pen = 6 * Math.max(0, load - 0.7);
       }
+      if (noise) { var dq = (this.rng() * 2 - 1) * noise * (1 + q * 0.25); q = Math.max(0, q + dq); g.T.q = Math.max(0, g.T.q + dq * 0.7); g.L.q = Math.max(0, g.L.q + dq * 0.3); }
       node.pv[s] = { q: q, far: far, moving: moving, stopped: stoppedN, pressure: q + far - pen + maxWait / TUNE.waitDiv, near: near, maxWait: maxWait, pen: pen,
         pL: g.L.q + g.L.w / TUNE.waitDiv, pT: g.T.q - pen + g.T.w / TUNE.waitDiv, nearL: g.L.near, nearT: g.T.near, wL: g.L.w, wT: g.T.w };
     }
